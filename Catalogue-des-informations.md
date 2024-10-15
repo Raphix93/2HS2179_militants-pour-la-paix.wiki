@@ -1,11 +1,12 @@
 # Objets (avec leurs propriétés)
 
 ## Personne
-nom
-date de naissance
-lieu de naissance
-origine
-formation
-occupation
+
+* Nom
+* Date de naissance
+* Lieu de naissance
+* Origine
+* Formation
+* Occupation
 
 ...
