@@ -2,11 +2,16 @@
 
 ## Personne
 
-* Nom
-* Date de naissance
-* Lieu de naissance
-* Origine
-* Formation
-* Occupation
+* nom
+* date de naissance
+* lieu de naissance
+* origine
+* formation
+* occupation
+
+## Lieu
+* nom
+* type
+* coordonnées géographiques
 
 ...
