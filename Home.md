@@ -7,5 +7,5 @@ Ce projet vise à une étude prosopographique d'une liste de militants pour la p
 ### Phase exploratoire
 
 * Problématique et questionnement
-* Liste des militants pour la paix
+* [Liste des militants pour la paix](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Liste-des-militants-pour-la-paix)
 * Catalogue des informations
