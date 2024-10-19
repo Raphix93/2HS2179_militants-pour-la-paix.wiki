@@ -1,0 +1,1 @@
+Cette page contient le commentaire du modèle conceptuel de cette étude.
