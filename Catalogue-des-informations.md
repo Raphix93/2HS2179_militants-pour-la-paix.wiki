@@ -33,10 +33,10 @@
 
 # Relations entre objets
 
-Personne est née dans lieu
-Personne est décédé dans lieu
-Personne est membre d'une organisation
-Personne a une distinction
-Distinction est émise par une organisation
-Oeuvre a pour auteur personne
-Oeuvre a lieu de publication
+* Personne est née dans lieu
+* Personne est décédé dans lieu
+* Personne est membre d'une organisation
+* Personne a une distinction
+* Distinction est émise par une organisation
+* Oeuvre a pour auteur personne
+* Oeuvre a lieu de publication
