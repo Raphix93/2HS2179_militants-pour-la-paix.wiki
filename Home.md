@@ -13,4 +13,4 @@ Ce projet vise à une étude prosopographique d'une liste de militants pour la p
 ### Création de la base de données
 
 * [Commentaire du modèle conceptuel](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Commentaire-du-modèle-conceptuel)
-* Modèle logique ou relationnel
+* [Modèle logique ou relationnel](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Modèle-logique-ou-relationnel)
