@@ -26,3 +26,11 @@
 * référence bibliographique
 * année de publication
 * lieu de publication
+
+# Relations entre objets
+
+personne est née dans lieu
+personne est décédé dans lieu
+personne est membre d'une organisation
+oeuvre a pour auteur personne
+oeuvre a lieu de publication
