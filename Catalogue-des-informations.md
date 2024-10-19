@@ -10,7 +10,6 @@
 * origine
 * formation
 * occupation
-* distinction
 
 ## Lieu
 * nom
@@ -27,10 +26,17 @@
 * année de publication
 * lieu de publication
 
+## Distinction
+* titre
+* organisation émettrice
+* date
+
 # Relations entre objets
 
-personne est née dans lieu
-personne est décédé dans lieu
-personne est membre d'une organisation
-oeuvre a pour auteur personne
-oeuvre a lieu de publication
+Personne est née dans lieu
+Personne est décédé dans lieu
+Personne est membre d'une organisation
+Personne a une distinction
+Distinction est émise par une organisation
+Oeuvre a pour auteur personne
+Oeuvre a lieu de publication
