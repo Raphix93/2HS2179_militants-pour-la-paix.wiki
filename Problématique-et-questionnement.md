@@ -8,5 +8,6 @@ En adoptant une démarche exploratoire de la thématique des militants pour la p
 * L'âge
 * Formation
 * Appartenance à des institutions
+* Activités militantes
 * Activités en dehors du militantisme
 * Distinction (prix)
