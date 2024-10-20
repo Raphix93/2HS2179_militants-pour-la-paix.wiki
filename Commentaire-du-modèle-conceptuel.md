@@ -12,14 +12,14 @@ Un métier ou tout autre type d'occupation Il s'agit d'une classe objet (persist
 ## Propriétés
 Nom standard, définition
 
-## Relations
-Une _Pursuit _ comprend une et une seule personne, une et une seule occupation (ces deux relations sont nécessaires) et éventuellement on peut associer une (et une seule) organisation auprès de laquelle l'activité est exercée.
-
 # Pursuit
 Le fait d'avoir telle occupation ou activité durant telle période Il s'agit d'une classe temporalité (temporal entity)
 
 ## Propriétés
 Date de début, date de fin
+
+## Relations
+Une _Pursuit_ comprend une et une seule personne, une et une seule occupation (ces deux relations sont nécessaires) et éventuellement on peut associer une (et une seule) organisation auprès de laquelle l'activité est exercée.
 
 # Organization
 Association, groupement, collectif qui se propose des buts ou objectifs déterminés, peut être à but lucratif ou nom, public ou privée. (persistent item)
