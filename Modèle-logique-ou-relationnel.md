@@ -1,5 +1,7 @@
 Ce modèle est issu de la transcription sous forme relationnelle du modèle conceptuel de cette étude.
 
+
+
 person(pk_person, name, origin, definition, gender, death_date, fk_birth)
 
 pursuit(pk_pursuit, fk_person, fk_occupation, fk_organisation, begin_date, end_date)
