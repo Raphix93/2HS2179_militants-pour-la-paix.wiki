@@ -4,8 +4,9 @@ En adoptant une démarche exploratoire de la thématique des militants pour la p
 
 # Questions de recherche
 
-* Origines géographiques et familiales des militants pour la paix
+* Origines géographiques
 * L'âge
 * Formation
 * Appartenance à des institutions
 * Activités en dehors du militantisme
+* Distinction (prix)
