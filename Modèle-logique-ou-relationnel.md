@@ -12,7 +12,7 @@ organization(pk_organization, fk_membership, fk_geographical_place, name, defini
 
 birth(pk_birth, date, sources, fk_geographical_place)
 
-geographical_place(pk_geographical_place, name, definition, longitude, latitude, fk_geographical_place_type)
+geographical_place(pk_geographical_place, name, definition, longitude, latitude)
 
 publication(pk_publication, fk_person, bibliography, publication_year)
 
