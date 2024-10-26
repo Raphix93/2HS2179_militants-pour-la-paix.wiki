@@ -8,6 +8,8 @@ pursuit(pk_pursuit, fk_person, fk_occupation, fk_organisation, begin_date, end_d
 
 occupation(pk_occupation, fk_pursuit, name, definition)
 
+membership(pk_membership, beginning_date, end_date, sources, fk_person)
+
 organization(pk_organization, fk_membership, fk_geographical_place, name, definition)
 
 birth(pk_birth, date, sources, fk_geographical_place)
