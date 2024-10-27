@@ -7,11 +7,15 @@ Tout être humain présent dans les données de cette étude.
 Nom, origin, definition, le genre, éventuellement la date de mort, sources de la notice. 
 Il s'agit d'une classe objet (persistent item).
 
+## Relations
+
 # Occupation
 Un métier ou tout autre type d'occupation Il s'agit d'une classe objet (persistent item).
 
 ## Propriétés
 Nom, définition
+
+## Relations
 
 # Pursuit
 Le fait d'avoir telle occupation ou activité durant telle période. 
@@ -21,7 +25,7 @@ Il s'agit d'une classe temporalité (temporal entity).
 Date de début, date de fin, sources
 
 ## Relations
-Une _Pursuit_ comprend une et une seule personne, une et une seule occupation (ces deux relations sont nécessaires) et éventuellement on peut associer une (et une seule) organisation auprès de laquelle l'activité est exercée.
+Une _Pursuit_ comprend une et une seule _person_, une et une seule _occupation_ (ces deux relations sont nécessaires) et éventuellement on peut associer une (et une seule) _organization_ auprès de laquelle l'activité est exercée.
 
 # Organization
 Association, groupement, collectif qui se propose des buts ou objectifs déterminés, peut être à but lucratif ou nom, publique ou privée. 
@@ -36,14 +40,16 @@ Appartenance d'une personne à une organisation durant une activité ou une pér
 ## Propriétés
 Date de début, date de fin
 
+## Relations
+
 # Geographical_place
 Portion déterminée de l'espace, peut être un pays, une ville. 
 Il s'agit d'une classe objet (persistent item).
 
 ## Propriétés
-Nom standard, définition, coordonnées géographique
+Nom, définition, latitude et longitude (coordonnées géographique), sources
 
-
+## Relations
 
 
 
