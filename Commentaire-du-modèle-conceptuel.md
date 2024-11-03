@@ -11,7 +11,7 @@ Il s'agit d'une classe objet (persistent item).
 Chaque _Person_ est associé à une seule _birth_ relié à une _geographical_place_. Une _person_ peut également être affilié à une ou plusieurs _organzazion_ en tant que _membership_. Un _person_ peut avoir des _publication_ ou des _award_ en lien avec ses activités militantes.
 
 # Occupation
-Un métier ou tout autre type d'occupation. Il s'agit d'une classe objet (persistent item).
+Un métier ou tout autre type d'occupation, qu'elle soit associative ou militante. Il s'agit d'une classe objet (persistent item).
 
 ## Propriétés
 Nom, définition
@@ -46,6 +46,7 @@ Appartenance d'une personne à une organisation durant une activité ou une pér
 Date de début, date de fin
 
 ## Relations
+_Membership_ met en relation une _person_ à une _organizazion_. 
 
 # Geographical_place
 Portion déterminée de l'espace, peut être un pays, une ville. 
