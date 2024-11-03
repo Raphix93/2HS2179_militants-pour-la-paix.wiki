@@ -8,7 +8,7 @@ Nom, origin, definition, le genre, éventuellement la date de mort, sources de l
 Il s'agit d'une classe objet (persistent item).
 
 ## Relations
-chaque _Person_ est associé à une seule _birth_ relié à une _geographical_place_. Une _person_ peut également être affilié à une ou plusieurs _organzazion_ en tant que _membership_. Un _person_ peut avoir des _publication_ ou des _award_ en lien avec ses activités militantes.
+Chaque _Person_ est associé à une seule _birth_ relié à une _geographical_place_. Une _person_ peut également être affilié à une ou plusieurs _organzazion_ en tant que _membership_. Un _person_ peut avoir des _publication_ ou des _award_ en lien avec ses activités militantes.
 
 # Occupation
 Un métier ou tout autre type d'occupation. Il s'agit d'une classe objet (persistent item).
@@ -17,6 +17,7 @@ Un métier ou tout autre type d'occupation. Il s'agit d'une classe objet (persis
 Nom, définition
 
 ## Relations
+L'_occupation_ a une ou plusieurs _pursuit_ la reliant à une _person_. 
 
 # Pursuit
 Le fait d'avoir telle occupation ou activité durant telle période. 
@@ -34,6 +35,9 @@ Il s'agit d'une classe objet (persistent item).
 
 ## Propriétés
 Nom standard, définition
+
+## Relations
+Une _organization_ doit être localisé avec une _geographical_place_. Une _organization_ peut être lié à une ou plusieurs _pursuit_.
 
 # Membership
 Appartenance d'une personne à une organisation durant une activité ou une période. Il s'agit d'une classe temporalité (temporal entity)
