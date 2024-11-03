@@ -46,7 +46,7 @@ Appartenance d'une personne à une organisation durant une activité ou une pér
 Date de début, date de fin
 
 ## Relations
-_Membership_ met en relation une _person_ à une _organizazion_. 
+_Membership_ met en relation une _person_ à une _organization_. 
 
 # Geographical_place
 Portion déterminée de l'espace, peut être un pays, une ville. 
@@ -56,7 +56,7 @@ Il s'agit d'une classe objet (persistent item).
 Nom, définition, latitude et longitude (coordonnées géographique), sources
 
 ## Relations
-
+_Geographical_place_ localise une _organization_ ou localise la naissance (_birth_) d'une _person_. 
 
 
 
