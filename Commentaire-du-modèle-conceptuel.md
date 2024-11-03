@@ -8,9 +8,10 @@ Nom, origin, definition, le genre, éventuellement la date de mort, sources de l
 Il s'agit d'une classe objet (persistent item).
 
 ## Relations
+chaque _Person_ est associé à une seule _birth_ relié à une _geographical_place_. Une _person_ peut également être affilié à une ou plusieurs _organzazion_ en tant que _membership_. Un _person_ peut avoir des _publication_ ou des _award_ en lien avec ses activités militantes.
 
 # Occupation
-Un métier ou tout autre type d'occupation Il s'agit d'une classe objet (persistent item).
+Un métier ou tout autre type d'occupation. Il s'agit d'une classe objet (persistent item).
 
 ## Propriétés
 Nom, définition
