@@ -20,7 +20,7 @@ Nom, définition
 L'_occupation_ a une ou plusieurs _pursuit_ la reliant à une _person_. 
 
 # Pursuit
-Le fait d'avoir telle occupation ou activité durant telle période. 
+Le fait d'avoir telles occupation ou activité durant telle période. 
 Il s'agit d'une classe temporalité (temporal entity).
 
 ## Propriétés
@@ -53,7 +53,7 @@ Portion déterminée de l'espace, peut être un pays, une ville.
 Il s'agit d'une classe objet (persistent item).
 
 ## Propriétés
-Nom, définition, latitude et longitude (coordonnées géographique), sources
+Nom, définition, latitude et longitude (coordonnées géographiques), sources
 
 ## Relations
 _Geographical_place_ localise une _organization_ ou localise la naissance (_birth_) d'une _person_. 
