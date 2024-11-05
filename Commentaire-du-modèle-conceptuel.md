@@ -8,7 +8,7 @@ Nom, origin, definition, le genre, éventuellement la date de mort, sources de l
 Il s'agit d'une classe objet (persistent item).
 
 ## Relations
-Chaque personne (_Person_) est associé à une seule naissance (_birth_) relié à une localisation (_geographical_place_). Une personne (_person_) peut également être affilié à une ou plusieurs organisation (_organzazion_) en tant que membre (_membership_). Une personne (_person_) peut avoir des publication (_publication_) ou des prix, distinctions (_award_) en lien avec ses activités militantes.
+Chaque personne (_person_) est associée à une seule naissance (_birth_) reliée à une localisation (_geographical_place_). Une personne (_person_) peut également être affiliée à une ou plusieurs organisations (_organzazion_) en tant que membre (_membership_). Une personne (_person_) peut avoir des publications (_publication_) ou des prix, distinctions (_award_) en lien avec ses activités militantes.
 
 # Occupation
 Un métier ou tout autre type d'occupation, qu'elle soit associative ou militante. Il s'agit d'une classe objet (persistent item).
@@ -27,7 +27,7 @@ Il s'agit d'une classe temporalité (temporal entity).
 Date de début, date de fin, sources
 
 ## Relations
-Une activité (_Pursuit_) comprend une et une seule personne (_person_), une et une seule occupation (_occupation_) (ces deux relations sont nécessaires) et éventuellement on peut associer une (et une seule) organisation (_organization_) auprès de laquelle l'activité est exercée.
+Une activité (_pursuit_) comprend une et une seule personne (_person_), une et une seule occupation (_occupation_) (ces deux relations sont nécessaires) et éventuellement on peut associer une (et une seule) organisation (_organization_) auprès de laquelle l'activité est exercée.
 
 # Organization
 Association, groupement, collectif qui se propose des buts ou objectifs déterminés, peut être à but lucratif ou nom, publique ou privée. 
