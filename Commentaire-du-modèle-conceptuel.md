@@ -56,7 +56,7 @@ Il s'agit d'une classe objet (persistent item).
 Nom, définition, latitude et longitude (coordonnées géographiques), sources
 
 ## Relations
-la localisation géographique (_Geographical_place_) localise une organisation (_organization_) ou localise la naissance (_birth_) d'une personne (_person_). 
+La localisation géographique (_Geographical_place_) localise une organisation (_organization_) ou localise la naissance (_birth_) d'une personne (_person_). 
 
 
 
