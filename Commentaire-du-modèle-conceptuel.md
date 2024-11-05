@@ -4,7 +4,7 @@ Cette page contient le commentaire du modèle conceptuel de cette étude.
 Tout être humain présent dans les données de cette étude. Il s'agit d'une classe objet (persistent item).
 
 ## Propriétés
-* Nom
+* Le nom
 * L'origin
 * La definition
 * Le genre
