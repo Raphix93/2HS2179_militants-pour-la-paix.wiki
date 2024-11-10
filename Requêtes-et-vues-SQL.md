@@ -2,10 +2,14 @@ Cette page contient les requêtes des vues SQL les plus utilisées dans le cadre
 
 # Requête 1 : vue "recompense"
 
+## Description
+Création d'une vue SQL regroupant les récompenses _(award)_ reçues par nom _(name)_ de personne _(person)_ 
 
-`-- Création d'une vue sql regroupant les récompenses reçu par nom de personne --`
-`SELECT `
-`a.definition, a.date, p.name`
-`FROM award a`
-`LEFT JOIN person p ON p.pk_person`
-`ORDER BY p.name`
+## Code
+`
+SELECT
+a.definition, a.date, p.name
+FROM award a
+LEFT JOIN person p ON p.pk_person
+ORDER BY p.name
+`
