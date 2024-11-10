@@ -6,6 +6,7 @@ Cette page contient les requêtes des vues SQL les plus utilisées dans le cadre
 Création d'une vue SQL regroupant les récompenses _(award)_ reçues par nom _(name)_ de personne _(person)_ 
 
 ## Code
+
 `
 SELECT
 a.definition, a.date, p.name
