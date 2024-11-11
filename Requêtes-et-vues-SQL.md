@@ -9,7 +9,7 @@ Création d'une vue SQL regroupant les récompenses _(award)_ reçues par nom _(
 
 `
 SELECT
-a.definition, a.date, p.name
+p.name, a.definition, a.date
 FROM award a
 LEFT JOIN person p ON p.pk_person
 ORDER BY p.name
