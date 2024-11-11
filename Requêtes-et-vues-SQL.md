@@ -8,9 +8,12 @@ Création d'une vue SQL regroupant les récompenses _(award)_ reçues par nom _(
 ## Code
 
 `
-SELECT
-p.name, a.definition, a.date
-FROM award a
-LEFT JOIN person p ON p.pk_person
-ORDER BY p.name
+SELECT p.name,
+       p.gender,
+       a.definition,
+       a.date
+  FROM person p
+       LEFT JOIN
+       award a ON a.fk_person = p.pk_person
+ ORDER BY p.name
 `
