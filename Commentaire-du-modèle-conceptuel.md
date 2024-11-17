@@ -71,7 +71,7 @@ Il s'agit d'une classe objet (persistent item).
 ## Relations
 La localisation géographique (_Geographical_place_) localise une organisation (_organization_) ou localise la naissance (_birth_) d'une personne (_person_). 
 
-# ceremony
+# obtainment
 
 ## Propriétés
 * Date
@@ -79,7 +79,7 @@ La localisation géographique (_Geographical_place_) localise une organisation (
 
 ## Relations
 
-La cérémonie _(ceremony)_ récompense une personne _(person)_ par un prix ou une distinction _(award)_. Il s'agit d'une classe temporalité (temporal entity).
+L'optention _(obtainment)_ récompense une personne _(person)_ par un prix ou une distinction _(award)_. Il s'agit d'une classe temporalité (temporal entity).
 
 # award
 
@@ -89,4 +89,4 @@ La cérémonie _(ceremony)_ récompense une personne _(person)_ par un prix ou u
 
 ## Relations
 
-Un _award_ est une distinction ou un prix récompensant une personne _(person)_ lors d'une cérémonie (ceremony). Il s'agit d'une classe objet (persistent item).
+Un _award_ est une distinction ou un prix récompensant une personne _(person)_ lors d'une obtention _(obtainment)_. Il s'agit d'une classe objet (persistent item).
