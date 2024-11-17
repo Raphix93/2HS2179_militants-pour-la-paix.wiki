@@ -2,7 +2,15 @@
 
 En adoptant une démarche exploratoire de la thématique des militants pour la paix, il s'agira de s'intéresser à un ensemble de militants pour la paix notable entre 1800 et nos jours. La méthodologie utilisée répondra à la [notion de champ](https://fr.wikipedia.org/wiki/Champ_(sociologie)) de Pierre Bourdieu, soit une étude des éléments comparable, soit par exemple l'âge, les origines, les activités de ces militants. Par ailleurs, dans le cadre d'une approche prosopographique, nous collecterons systématiquement les caractéristiques des agents.
 
-# Questions de recherche (indicateurs)
+# Questions de recherche 
+
+* Les militants pour la paix ont-ils exercé leur militantisme dans leur pays d'origine?
+* Quelles étaient leurs activités en marge de leur militantisme?
+* Durant leur vie, ont-ils été affiliés à des organisations ?
+* Leur militantisme, a-t-il été reconnu par un prix ou une distinction?
+
+
+# indicateurs
 
 * Origines géographiques
 * L'âge
