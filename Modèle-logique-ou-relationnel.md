@@ -18,7 +18,7 @@ geographical_place(pk_geographical_place, name, definition, longitude, latitude)
 
 publication(pk_publication, fk_person, bibliography, publication_year)
 
-Obtainment(pk_obtainment, date, sources, fk_person, fk_award)
+obtainment(pk_obtainment, date, sources, fk_person, fk_award)
 
 award(pk_award, fk_person, definition, date, sources)
 
