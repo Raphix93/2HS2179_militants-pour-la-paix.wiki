@@ -71,7 +71,7 @@ Il s'agit d'une classe objet (persistent item).
 ## Relations
 La localisation géographique (_Geographical_place_) localise une organisation (_organization_) ou localise la naissance (_birth_) d'une personne (_person_). 
 
-ceremony
+# ceremony
 
 ## Propriétés
 * Date
