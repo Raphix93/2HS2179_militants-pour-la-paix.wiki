@@ -1,6 +1,6 @@
 # Requêtes SPARQL
 
-Liste des militants de la paix ([https://en.wikipedia.org/wiki/List_of_peace_activists](https://en.wikipedia.org/wiki/List_of_peace_activists)
+Liste des militants de la paix ([https://en.wikipedia.org/wiki/List_of_peace_activists](https://en.wikipedia.org/wiki/List_of_peace_activists))
 
 `
 PREFIX dbr: <http://dbpedia.org/resource/>
