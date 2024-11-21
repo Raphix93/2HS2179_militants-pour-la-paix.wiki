@@ -20,5 +20,5 @@ publication(pk_publication, fk_person, bibliography, publication_year)
 
 obtainment(pk_obtainment, date, sources, fk_person, fk_award)
 
-award(pk_award, fk_person, definition, date, sources)
+award(pk_award, fk_obtainment, definition, sources)
 
