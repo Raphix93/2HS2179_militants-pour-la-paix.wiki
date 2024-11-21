@@ -15,3 +15,7 @@ Ce projet vise à une étude prosopographique d'une liste de militants pour la p
 * [Commentaire du modèle conceptuel](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Commentaire-du-modèle-conceptuel)
 * [Modèle logique ou relationnel](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Modèle-logique-ou-relationnel)
 * [Requêtes et vues SQL](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Requêtes-et-vues-SQL)
+
+### Récupération et analyse de données existantes
+
+* [Explorer DBpedia]
