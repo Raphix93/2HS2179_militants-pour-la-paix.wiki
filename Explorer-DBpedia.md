@@ -78,8 +78,6 @@ ORDER BY ?birthYear
 PREFIX dbr: <http://dbpedia.org/resource/> 
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 SELECT DISTINCT ?o1 (str(?label) AS ?name) ?gender ?birthYear ?birthPlace ?deathDate ?deathPlace 
 WHERE {
