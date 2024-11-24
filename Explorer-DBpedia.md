@@ -2,7 +2,7 @@
 
 Liste des militants de la paix ([https://en.wikipedia.org/wiki/List_of_peace_activists](https://en.wikipedia.org/wiki/List_of_peace_activists))
 
-## Requête 1 : liste des activistes pour la paix
+## Requête 1 : Liste des activistes pour la paix
 
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
