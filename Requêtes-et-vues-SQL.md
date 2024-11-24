@@ -7,7 +7,7 @@ Création d'une vue SQL regroupant les distinction _(award)_ reçues _(obtainmen
 
 ## Code
 
-`
+```
 SELECT p.name,
        p.gender,
        a.definition,
@@ -20,4 +20,4 @@ JOIN
 JOIN
     award a ON o.fk_award = a.pk_award
 ORDER BY o.date
-`
+```
