@@ -75,30 +75,25 @@ ORDER BY ?birthYear
 ## Requête 5 : Liste des militants pour la paix avec des propriétés
 
 ```
-PREFIX dbr: <http://dbpedia.org/resource/> 
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
-
-SELECT DISTINCT ?o1 (str(?label) AS ?name) ?gender ?birthYear ?birthPlace ?deathDate ?deathPlace 
+PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT (?o1 AS ?subject_uri) ?birthYear
+#(COUNT(*) AS ?effectif) 
 WHERE {
-  SELECT DISTINCT ?o1 ?gender ?birthDate ?birthYear ?label ?birthPlace ?deathDate ?deathPlace 
-  WHERE { 
+SELECT DISTINCT ?o1 ?birthYear ?target (str(?label) as ?name)
+WHERE { 
     {
-      {dbr:List_of_peace_activists ?p ?o1. }
+       {dbr:List_of_peace_activists ?p ?o1. }
     }
     ?o1 a dbo:Person;
-        dbo:birthDate ?birthDate;
-        rdfs:label ?label.
-    OPTIONAL { ?o1 dbo:gender ?gender. }  # Récupération du genre
-    OPTIONAL { ?o1 dbo:birthPlace ?birthPlace. }
-    OPTIONAL { ?o1 dbo:deathDate ?deathDate. }
-    OPTIONAL { ?o1 dbo:deathPlace ?deathPlace. }
-    
-    BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
-    
-    FILTER ((?birthYear >= 1800)
-            && LANG(?label) = 'en') 
-  }
-}
+    dbp:birthDate | dbo:birthDate ?birthDate;
+    dbp:occupation | dbo:occupation ?target.
+?target rdfs:label ?label.
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+    FILTER ( (?birthYear >= 1800   )  && LANG(?label) = 'en') # 
+        }
 ORDER BY ?birthYear
+}
 ```
