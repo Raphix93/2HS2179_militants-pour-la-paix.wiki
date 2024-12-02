@@ -41,8 +41,39 @@ COMMIT;
 VACUUM;
 ```
 
+# Requête 2 : Importer les personnes
 
-# Requête 2 : vue "distinction"
+## Chercher les doublons
+```
+-- si le résultat est vide (pas de lignes) il n'y a pas de doublons
+SELECT person_uri
+FROM dbp_liste_personnes lp 
+GROUP BY person_uri
+HAVING COUNT(*) > 1 ;
+
+-- compter les personnes à importer
+SELECT COUNT(*)
+FROM dbp_liste_personnes lp;
+```
+## Insérer les personnes 
+```
+INSERT INTO person (birth_year, dbpedia_uri, import_metadata)
+SELECT birthYear, person_uri, "Importé le 01 décembre 2024 depuis le résultat d'une requête SPARQL sur DBPedia (voir: "
+FROM dbp_liste_personnes lp ;    
+```
+## Ajouter les noms
+```
+UPDATE person 
+SET label = TRIM(REPLACE(SUBSTR(dbpedia_uri,LENGTH('http://dbpedia.org/resource/')+ 1), '_', ' '));
+```
+## Création des lignes dans la table référence contenant l'URI
+```
+INSERT INTO reference (fk_person , exact_reference , fk_document , fk_reference_type)
+SELECT pk_person, dbpedia_uri, 1, 1
+FROM person p ;
+```
+
+# Requête 3 : vue "distinction"
 
 ## Description
 Création d'une vue SQL regroupant les distinction _(award)_ reçues _(obtainment)_ pour chaque personne _(person)_ ordonné dans l'ordre chronologique de l'obtention de la distinction.
