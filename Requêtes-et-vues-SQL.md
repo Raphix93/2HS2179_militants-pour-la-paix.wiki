@@ -63,9 +63,11 @@ FROM dbp_liste_personnes lp ;
 ```
 ## Ajouter les noms
 ```
-UPDATE person 
-SET label = TRIM(REPLACE(SUBSTR(dbpedia_uri,LENGTH('http://dbpedia.org/resource/')+ 1), '_', ' '));
+UPDATE person
+SET name = TRIM(REPLACE(SUBSTR(dbpedia_uri, LENGTH('http://dbpedia.org/resource/') + 1), '_', ' '))
+WHERE dbpedia_uri LIKE 'http://dbpedia.org/resource/%';
 ```
+
 ## Création des lignes dans la table référence contenant l'URI
 ```
 INSERT INTO reference (fk_person , exact_reference , fk_document , fk_reference_type)
