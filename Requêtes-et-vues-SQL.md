@@ -1,6 +1,6 @@
 Cette page contient les requêtes des vues SQL les plus utilisées dans le cadre de cette étude.
 
-# Requête 1 : vue "effacer les tables"
+# Requête 1 : "effacer les tables"
 
 ## Description
 Le script fourni dans les consignes ne fonctionnait pas pour moi, j'ai procédé table par table pour remettre mes tables à zero.
