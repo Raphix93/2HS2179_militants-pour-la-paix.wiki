@@ -58,7 +58,7 @@ FROM dbp_liste_personnes lp;
 ## Insérer les personnes 
 ```
 INSERT INTO person (birth_year, dbpedia_uri, import_metadata)
-SELECT birthYear, person_uri, "Importé le 01 décembre 2024 depuis le résultat d'une requête SPARQL sur DBPedia (voir: https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Explorer-DBpedia) "
+SELECT birthYear, subject_uri, "Importé le 01 décembre 2024 depuis le résultat d'une requête SPARQL sur DBPedia (voir: https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Explorer-DBpedia) "
 FROM dbp_liste_personnes lp ;    
 ```
 ## Ajouter les noms
