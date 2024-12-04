@@ -4,10 +4,9 @@ Cette page contient les requêtes des vues SQL les plus utilisées dans le cadre
 
 ## Description
 Le script fourni dans les consignes ne fonctionnait pas pour moi, j'ai procédé table par table pour remettre mes tables à zero.
-Ce script réinitialise la base de données en supprimant toutes les données des tables, en réinitialisant les compteurs d'auto-incrémentation, et en optimisant la base. Il désactive temporairement les clés étrangères pour éviter les conflits lors des suppressions, puis les réactive après les modifications. Enfin, la commande VACUUM libère l'espace inutilisé.
+Ce script réinitialise la base de données en supprimant toutes les données des tables, en réinitialisant les compteurs d'auto-incrémentation, et en optimisant la base. Il désactive temporairement les clés étrangères pour éviter les conflits lors des suppressions, puis les réactive après les modifications. Enfin, la commande VACUUM exécutée ensuite libère l'espace inutilisé.
 
 ```
-BEGIN TRANSACTION;
 
 PRAGMA foreign_keys = OFF;
 
@@ -37,15 +36,13 @@ DELETE FROM sqlite_sequence WHERE name = 'person';
 
 PRAGMA foreign_keys = ON;
 
-COMMIT;
-
 VACUUM;
 ```
 
 # Requête 2 : Importer les personnes
 
 ## Chercher les doublons
-Ce script vérifie l'absence de doublons dans person_uri et compte le nombre total d'enregistrements dans la table dbp_liste_personnes.
+Ce script vérifie l'absence de doublons dans _person_uri_ et compte le nombre total d'enregistrements dans la table _dbp_liste_personnes_.
 ```
 -- si le résultat est vide (pas de lignes) il n'y a pas de doublons
 SELECT person_uri
@@ -58,6 +55,7 @@ SELECT COUNT(*)
 FROM dbp_liste_personnes lp;
 ```
 ## Insérer les personnes 
+Ce script insère dans la table _person _les données issues de _dbp_liste_personnes_, avec une métadonnée indiquant leur provenance et la date d'importation.
 ```
 INSERT INTO person (birth_year, dbpedia_uri, import_metadata)
 SELECT birthYear, subject_uri, "Importé le 01 décembre 2024 depuis le résultat d'une requête SPARQL sur DBPedia (voir: https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Explorer-DBpedia) "
