@@ -45,6 +45,7 @@ VACUUM;
 # Requête 2 : Importer les personnes
 
 ## Chercher les doublons
+Ce script vérifie l'absence de doublons dans person_uri et compte le nombre total d'enregistrements dans la table dbp_liste_personnes.
 ```
 -- si le résultat est vide (pas de lignes) il n'y a pas de doublons
 SELECT person_uri
