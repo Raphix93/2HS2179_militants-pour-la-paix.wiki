@@ -62,7 +62,7 @@ SELECT birthYear, subject_uri, "Importé le 01 décembre 2024 depuis le résulta
 FROM dbp_liste_personnes lp ;    
 ```
 ## Ajouter les noms
-Ce script met à jour la colonne _name _de la table _person _en extrayant et en nettoyant le nom depuis l'URL _dbpedia_uri_.
+Ce script met à jour la colonne _name_ de la table _person_ en extrayant et en nettoyant le nom depuis l'URL _dbpedia_uri_.
 ```
 UPDATE person
 SET name = TRIM(REPLACE(SUBSTR(dbpedia_uri, LENGTH('http://dbpedia.org/resource/') + 1), '_', ' '))
