@@ -4,6 +4,7 @@ Cette page contient les requêtes des vues SQL les plus utilisées dans le cadre
 
 ## Description
 Le script fourni dans les consignes ne fonctionnait pas pour moi, j'ai procédé table par table pour remettre mes tables à zero.
+Ce script réinitialise la base de données en supprimant toutes les données des tables, en réinitialisant les compteurs d'auto-incrémentation, et en optimisant la base. Il désactive temporairement les clés étrangères pour éviter les conflits lors des suppressions, puis les réactive après les modifications. Enfin, la commande VACUUM libère l'espace inutilisé.
 
 ```
 BEGIN TRANSACTION;
