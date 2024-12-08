@@ -1,8 +1,32 @@
-# Requête 1 : "effacer les tables"
+# Requete 1 : Extraction de la liste "person"
+
+Effectif de la liste (08.12.2024) : 369 personnes
+
+Cette requête SPARQL extrait les personnes (?o1) associées à la ressource List_of_peace_activists sur DBpedia en conservant leurs sources sous la forme d'un uri (?subject_uri). Elle récupère leur année de naissance (?birthYear), calculée à partir de leur date de naissance, ainsi que leur label en anglais (?label). Les résultats incluent uniquement les individus nés après 1800 et sont triés par année de naissance croissante.
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT (?o1 AS ?subject_uri) ?birthYear ?label
+WHERE {
+  dbr:List_of_peace_activists ?p ?o1.
+  ?o1 a dbo:Person;
+      dbo:birthDate ?birthDate;
+      rdfs:label ?langLabel.
+  BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+  BIND(STR(?langLabel) AS ?label)
+  FILTER (?birthYear >= 1800 && LANG(?langLabel) = 'en')
+}
+ORDER BY ?birthYear
+```
+
+# Requête 2 : "effacer les tables"
 
 ## Description
-Le script fourni dans les consignes ne fonctionnait pas pour moi, j'ai procédé table par table pour remettre mes tables à zero.
-Ce script réinitialise la base de données en supprimant toutes les données des tables, en réinitialisant les compteurs d'auto-incrémentation, et en optimisant la base. Il désactive temporairement les clés étrangères pour éviter les conflits lors des suppressions, puis les réactive après les modifications. Enfin, la commande VACUUM exécutée ensuite libère l'espace inutilisé.
+Le script fourni dans les consignes ne fonctionnait pas pour moi, j'ai procédé table par table pour remettre mes tables à zero. Ce script réinitialise la base de données en supprimant toutes les données des tables, en réinitialisant les compteurs d'auto-incrémentation, et en optimisant la base. Il désactive temporairement les clés étrangères pour éviter les conflits lors des suppressions, puis les réactive après les modifications. Enfin, la commande VACUUM exécutée ensuite libère l'espace inutilisé.
 
 ```
 
@@ -37,7 +61,7 @@ PRAGMA foreign_keys = ON;
 VACUUM;
 ```
 
-# Requête 2 : Importer les personnes
+# Requête 3 : Importer les personnes
 
 ## Chercher les doublons
 Ce script vérifie l'absence de doublons dans _person_uri_ et compte le nombre total d'enregistrements dans la table _dbp_liste_personnes_.
