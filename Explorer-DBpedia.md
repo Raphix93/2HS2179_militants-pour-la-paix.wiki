@@ -84,6 +84,8 @@ ORDER BY ?birthYear
 
 ## Requête 5 : Liste des militants pour la paix avec des propriétés
 
+Effectif de la liste (08.12.2024) : 80 personnes
+
 Cette requête SPARQL extrait les informations sur les personnes (?o1) associées à List_of_peace_activists dans DBpedia, en incluant leur année de naissance (?birthYear). Elle vérifie que les individus sont des personnes (dbo:Person), récupère leurs professions (?target) avec un label en anglais, et calcule l'année de naissance (BIND) à partir de leur date de naissance (dbp:birthDate ou dbo:birthDate). La requête filtre pour inclure uniquement les personnes nées après 1800 et trie les résultats par année de naissance (ORDER BY ?birthYear).
 
 ```
@@ -108,4 +110,34 @@ BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
         }
 ORDER BY ?birthYear
 }
+```
+
+## Requête 6 : Liste des militants pour la paix avec propriété "date de naissance"
+
+Effectif de la liste (08.12.2024) : 369 personnes
+
+Cette requête SPARQL identifie les personnes (?o1) associées à la ressource List_of_peace_activists sur DBpedia. Pour chaque personne, elle extrait leur nom (?label, converti en chaîne ?name) et leur année de naissance (?birthYear), calculée à partir de la propriété dbo:birthDate. La requête filtre les résultats pour inclure uniquement les personnes nées après 1800, avec un label en anglais (LANG(?label) = 'en')). Les résultats sont triés par ordre croissant d'année de naissance (ORDER BY ?birthYear).
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT DISTINCT ?o1  (str(?label) as ?name) ?birthYear
+WHERE {
+SELECT DISTINCT ?o1 ?birthDate ?birthYear ?label
+WHERE { 
+  {
+        {dbr:List_of_peace_activists ?p ?o1. }
+  }
+  ?o1 a dbo:Person;
+    dbo:birthDate ?birthDate;
+    rdfs:label ?label.
+  BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+  FILTER ( (?birthYear >= 1800
+  #            && ?birthYear < 2000
+              )
+              && LANG(?label) = 'en') 
+        }
+}
+ORDER BY ?birthYear
 ```
