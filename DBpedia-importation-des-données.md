@@ -97,3 +97,27 @@ INSERT INTO reference (fk_person , exact_reference , fk_document , fk_reference_
 SELECT pk_person, dbpedia_uri, 1, 1
 FROM person p ;
 ```
+
+## Liste des occupations
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT (?o1 AS ?subject_uri) (dbo:occupation as ?property_uri) (?target AS ?object_uri)  (?name as ?label)
+#(COUNT(*) AS ?effectif) 
+WHERE {
+SELECT DISTINCT ?o1 ?target (str(?label) as ?name)
+WHERE { 
+    dbr:List_of_peace_activists ?p ?o1.
+    ?o1 a dbo:Person;
+    dbp:birthDate | dbo:birthDate ?birthDate;
+    dbp:occupation | dbo:occupation ?target.
+?target rdfs:label ?label.
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+    FILTER ( (?birthYear >= 1800   )  && LANG(?label) = 'en') 
+        }
+ORDER BY ?birthYear
+}
+```
