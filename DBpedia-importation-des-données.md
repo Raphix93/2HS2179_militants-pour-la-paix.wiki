@@ -98,6 +98,8 @@ SELECT pk_person, dbpedia_uri, 1, 1
 FROM person p ;
 ```
 
+# Importer les occupations
+
 ## Liste des occupations
 
 ```
@@ -121,3 +123,6 @@ BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
 ORDER BY ?birthYear
 }
 ```
+
+## Création des occupations / activités
+
