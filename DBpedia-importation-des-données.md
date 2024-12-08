@@ -126,3 +126,12 @@ ORDER BY ?birthYear
 
 ## Création des occupations / activités
 
+Cette requête SQL regroupe les enregistrements de la table dbp_occupation par label (label) et URI d'objet (object_uri). Elle compte le nombre d'occurrences pour chaque combinaison (COUNT(*) AS effectif) et trie les résultats par ordre décroissant de cet effectif (ORDER BY effectif DESC). Elle permet d'identifier les occupations les plus fréquentes pour nos personnes (_person_).
+
+```
+SELECT label , object_uri , COUNT(*) AS effectif
+FROM dbp_occupation do 
+GROUP BY label, object_uri 
+ORDER BY effectif DESC ;
+```
+
