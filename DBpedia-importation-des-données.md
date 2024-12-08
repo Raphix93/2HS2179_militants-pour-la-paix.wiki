@@ -80,7 +80,7 @@ FROM dbp_liste_personnes lp;
 Ce script insère dans la table _person _les données issues de _dbp_liste_personnes_, avec une métadonnée indiquant leur provenance et la date d'importation.
 ```
 INSERT INTO person (birth_year, dbpedia_uri, import_metadata)
-SELECT birthYear, subject_uri, "Importé le 01 décembre 2024 depuis le résultat d'une requête SPARQL sur DBPedia (voir: https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Explorer-DBpedia) "
+SELECT birthYear, subject_uri, "Importé le 01 décembre 2024 depuis le résultat d'une requête SPARQL sur DBPedia (voir: https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/DBpedia-importation-des-données) "
 FROM dbp_liste_personnes lp ;    
 ```
 ## Ajouter les noms
