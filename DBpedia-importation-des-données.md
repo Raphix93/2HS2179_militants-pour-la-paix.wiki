@@ -1,4 +1,4 @@
-# Requete 1 : Extraction de la liste "person"
+# Extraction de la liste "person"
 
 Effectif de la liste (08.12.2024) : 369 personnes
 
@@ -23,7 +23,7 @@ WHERE {
 ORDER BY ?birthYear
 ```
 
-# Requête 2 : "effacer les tables"
+# Effacer les tables
 
 ## Description
 Le script fourni dans les consignes ne fonctionnait pas pour moi, j'ai procédé table par table pour remettre mes tables à zero. Ce script réinitialise la base de données en supprimant toutes les données des tables, en réinitialisant les compteurs d'auto-incrémentation, et en optimisant la base. Il désactive temporairement les clés étrangères pour éviter les conflits lors des suppressions, puis les réactive après les modifications. Enfin, la commande VACUUM exécutée ensuite libère l'espace inutilisé.
@@ -61,7 +61,7 @@ PRAGMA foreign_keys = ON;
 VACUUM;
 ```
 
-# Requête 3 : Importer les personnes
+# Importer les personnes
 
 ## Chercher les doublons
 Ce script vérifie l'absence de doublons dans _person_uri_ et compte le nombre total d'enregistrements dans la table _dbp_liste_personnes_.
