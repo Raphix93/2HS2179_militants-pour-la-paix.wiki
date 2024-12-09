@@ -135,3 +135,34 @@ GROUP BY label, object_uri
 ORDER BY effectif DESC ;
 ```
 
+Cette suite de requêtes ci-dessous insère dans la table occupation des données uniques sur les occupations (original_uri, label) issues de la table dbp_occupation, en regroupant les résultats par URI et nom. Ensuite, elle inspecte les données insérées dans occupation, puis analyse les relations entre les personnes (person) et leurs occupations (occupation) via la table de jointure dbp_occupation, en affichant les labels correspondants.
+
+```
+INSERT INTO occupation (original_uri, label)
+SELECT target, name
+FROM dbp_occupation do 
+GROUP BY target, name 
+ORDER BY name;
+
+--puis on inspecte le résultat
+SELECT label, original_uri 
+FROM occupation o ;
+
+/*
+on inspecte les données à travers la table jointure dbp_occupation
+*/
+SELECT p.label, o.label 
+FROM dbp_occupation do 
+JOIN person p ON p.dbpedia_uri = do.subject_uri 
+JOIN occupation o ON o.original_uri = do.target ;
+```
+## Table pursuit
+
+Cette requête insère dans la table pursuit les relations entre les personnes et leurs occupations en utilisant leurs clés primaires. Elle associe les identifiants des personnes (fk_person) et des occupations (fk_occupation) en effectuant des jointures entre la table de jointure dbp_occupation, la table des personnes (person), et celle des occupations (occupation).
+```
+INSERT INTO pursuit (fk_person, fk_occupation )
+SELECT p.pk_person, o.pk_occupation 
+FROM dbp_occupation do 
+JOIN person p ON p.dbpedia_uri = do.subject_uri 
+JOIN occupation o ON o.original_uri = do.target ;
+```
