@@ -2,7 +2,29 @@
 
 ## Naissances
 
-La visualisation des données suivante est issue de l'analyse de ma base de données sur les militants de la paix entre 1800 et 2000. L'on constate une nette augmentation de ce militantisme pacifique de la part de personnes nées après ou pendant les Guerres mondiales.
+L'analyse des données est issue de l'extraction des données de DBpedia avec la requête suivante : 
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT (?o1 AS ?subject_uri) ?birthYear ?label
+WHERE {
+  dbr:List_of_peace_activists ?p ?o1.
+  ?o1 a dbo:Person;
+      dbo:birthDate ?birthDate;
+      rdfs:label ?langLabel.
+  BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+  BIND(STR(?langLabel) AS ?label)
+  FILTER (?birthYear >= 1800 && LANG(?langLabel) = 'en')
+}
+ORDER BY ?birthYear
+```
+Nous avons un effectif (le 08.12.2024) de 369 personnes à étudier. Une première question intéressante pourrait être l'analyse de la distribution des dates de naissances. Un script python sera utilisé pour l'analyse et la visualisation de la distribution. Le script est disponible sous "data_analyse/dbp_annees_de_naissance_exploration.ipynb".
+
+La visualisation des données suivante est issue de l'analyse des données de ma base de données sur les militants de la paix entre 1800 et 2000. 
 
 ![](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/birth_years_plt_20241208.png)
 
+L'on peut constater une nette augmentation de ce militantisme pacifique de la part de personnes nées après ou pendant les Guerres mondiales.
