@@ -20,4 +20,4 @@ Ce projet vise à une étude prosopographique d'une liste de militants pour la p
 
 * [Explorer DBpedia](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Explorer-DBpedia)
 * [DBpedia importation des données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/DBpedia-importation-des-données)
-* Visualiser les données de DBpedia
+* [Visualisation des données de DBpedia](https://github.com/Raphix93/2HS2179_militants-pour-la-paix.wiki.git)
