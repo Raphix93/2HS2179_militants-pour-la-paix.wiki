@@ -29,29 +29,6 @@ La visualisation des données suivante est issue de l'analyse des données de ma
 
 L'on peut constater une nette augmentation de ce militantisme pacifique de la part de personnes nées après ou pendant les Guerres mondiales.
 
-## Liste des disciplines académiques
-
-```
-PREFIX dbr: <http://dbpedia.org/resource/>
-PREFIX dbp: <http://dbpedia.org/property/>
-PREFIX dbo: <http://dbpedia.org/ontology/>
-PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
-SELECT DISTINCT (?o1 AS ?subject_uri) (dbo:occupation as ?property_uri) (?target AS ?object_uri)  (?name as ?label)
-#(COUNT(*) AS ?effectif) 
-WHERE {
-SELECT DISTINCT ?o1 ?target (str(?label) as ?name)
-WHERE { 
-      dbr:List_of_peace_activists ?p ?o1.
-    ?o1 a dbo:Person;
-    dbp:birthDate | dbo:birthDate ?birthDate;
-    dbp:academicDiscipline ?target.
-?target rdfs:label ?label.
-BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
-    FILTER ( (?birthYear >= 1800 && ?birthYear < 2000 )  && LANG(?label) = 'en') 
-        }
-ORDER BY ?birthYear
-}
-```
 ## Nationalité
 
 ```
