@@ -57,7 +57,7 @@ BIND(IF(
     STR(?mixedNationality)
 ) as ?nationality)
 BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
-    FILTER ( (?birthYear >= 1351   )) 
+    FILTER ( (?birthYear >= 1800   )) 
         }
 ORDER BY ?birthYear
 }
