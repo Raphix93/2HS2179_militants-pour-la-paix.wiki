@@ -1,5 +1,7 @@
 Cette page contient le commentaire du modèle conceptuel de cette étude. Les objets de l'étude sont nommés en anglais et seront importés ainsi dans la base de données.
 
+![diagramme](diagramme/diagramme.png)
+
 # Person
 Tout être humain présent dans les données de cette étude. Il s'agit d'une classe objet (persistent item).
 
