@@ -21,7 +21,7 @@
 * type
 * siège
 
-## Oeuvre
+## Publication
 * référence bibliographique
 * année de publication
 * lieu de publication
@@ -38,5 +38,5 @@
 * Personne est membre d'une organisation
 * Personne a une distinction
 * Distinction est émise par une organisation
-* Oeuvre a pour auteur personne
-* Oeuvre a lieu de publication
+* Publication a pour auteur personne
+* Publication a lieu de publication
