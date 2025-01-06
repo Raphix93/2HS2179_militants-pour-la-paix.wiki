@@ -23,6 +23,7 @@ ORDER BY o.date
 ```
 # Requête 2 : vue "pursuit"
 
+## Description
 Création d'une vue SQL regroupant les personnes (_person_) et leurs occupations (_occupation_)
 
 ## Code
