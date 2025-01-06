@@ -1,4 +1,4 @@
-Cette page contient le commentaire du modèle conceptuel de cette étude.
+Cette page contient le commentaire du modèle conceptuel de cette étude. Les objets de l'étude sont nommés en anglais et seront importés ainsi dans la base de données.
 
 # Person
 Tout être humain présent dans les données de cette étude. Il s'agit d'une classe objet (persistent item).
