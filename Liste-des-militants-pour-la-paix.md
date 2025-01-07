@@ -1,6 +1,6 @@
-# Liste des militants pour la paix
+# Sources numériques
 
-Sources sous la forme de listes provenant de wikipedia et utilisées comme échantillon des militants pour la paix dans le cadre de cette étude. La liste la plus complète des militants pour la paix est celle en anglais.
+La sources des données du projet sont sous la forme de listes provenant de wikipedia et utilisées comme échantillon des militants pour la paix dans le cadre de cette étude. La liste la plus complète des militants pour la paix est celle en anglais.
 
 * [https://fr.wikipedia.org/wiki/Liste_de_militants_pour_la_paix](https://fr.wikipedia.org/wiki/Liste_de_militants_pour_la_paix)
 
