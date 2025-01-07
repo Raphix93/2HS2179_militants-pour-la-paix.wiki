@@ -3,6 +3,7 @@
 ## Introduction
 
 ![logo](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/image/Logo.png)
+_Logo du projet de recherche_
 
 Ce projet est effectué dans le cadre du cours "humanités numériques I : production et gestion des données" à l'Université de Neuchâtel pour le cursus du Master en Patrimoine régional et humanités numériques. Ce cours vise à une acquisition de compétences en gestion de données, notamment en base de données, l'extraction de données dans un environnement du web sémantique, la curation de celles-ci dans un environnement SQL, et leurs importations et utilisations dans un cas pratique d'étude historique avec comme produit final une analyse et visualisation de ces données afin de répondre à des questions de recherche. 
 
