@@ -5,6 +5,7 @@ En adoptant une démarche exploratoire de la thématique des militants pour la p
 # Questions de recherche 
 
 * Quelles sont les origines des militants pour la paix ?
+* Quel est l'âge moyen des militants pour la paix ?
 * Quelles étaient leurs activités en marge de leur militantisme ?
 * Durant leur vie, ont-ils été affiliés à des organisations ?
 * Leur militantisme, a-t-il été reconnu par un prix ou une distinction?
