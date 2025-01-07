@@ -1,6 +1,6 @@
 # Sources numériques
 
-La sources des données du projet sont sous la forme de listes provenant de wikipedia et utilisées comme échantillon des militants pour la paix dans le cadre de cette étude. La liste la plus complète des militants pour la paix est celle en anglais.
+La source des données du projet est sous la forme de liste provenant de wikipedia et utilisée comme échantillon des militants pour la paix dans le cadre de cette étude. La version linguistique la plus complète de la liste des militants pour la paix est celle en anglais.
 
 * [https://fr.wikipedia.org/wiki/Liste_de_militants_pour_la_paix](https://fr.wikipedia.org/wiki/Liste_de_militants_pour_la_paix)
 
