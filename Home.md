@@ -8,7 +8,7 @@ Cette étude vise à une étude prosopographique d'une liste de militants pour l
 
 ## Méthodologie
 
-Voici la méthodologie utilisée dans le cadre de ce projet : 
+La méthodologie utilisée dans le cadre de ce projet est la suivante : 
 
 * Création d'un wiki du projet pour en détailler le contenu
 * Identification de sources numériques pour son exploitation dans catalogue détaillé des informations
