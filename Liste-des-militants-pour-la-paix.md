@@ -1,4 +1,4 @@
-# Sources numériques
+# Source numérique
 
 La source des données du projet est sous la forme de liste provenant de wikipedia et utilisée comme échantillon des militants pour la paix dans le cadre de cette étude. La version linguistique la plus complète de la liste des militants pour la paix est celle en anglais.
 
