@@ -1,4 +1,4 @@
-# Etude prosopographique des militants pour la paix
+# Etude sur les militants pour la paix
 
 ## Introduction
 
