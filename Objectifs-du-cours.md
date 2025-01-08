@@ -36,4 +36,4 @@ On peut ajouter à ce dossier de base quelques éléments qui permettent d'avoir
 1. l’adaptation des deux notebooks Jupyter présentés au cours à son propre sujet, ainsi qu’une distribution dans le temps des années de naissance des personnes, et éventuellement de leur nationalité ou métier, etc. [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Visualiser-les-données-de-DBpedia)
 
 > [!IMPORTANT]
-> > Le dossier et toutes ses parties, notamment les parties descriptives sous forme de texte, seront rédigée avec tout le soin nécessaire. La qualité de présentation du dossier, ainsi que celle de l'exposé lors de l'examen, sont importants en termes de résultat de l'évaluation.
+> Le dossier et toutes ses parties, notamment les parties descriptives sous forme de texte, seront rédigée avec tout le soin nécessaire. La qualité de présentation du dossier, ainsi que celle de l'exposé lors de l'examen, sont importants en termes de résultat de l'évaluation.
