@@ -1,4 +1,4 @@
-# Objectifs du cours
+# Livrables
 
 Les objectifs du cours relatifs au rendu attendu sont les suivants
 
