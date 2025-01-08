@@ -4,6 +4,7 @@ Les objectifs du cours relatifs au rendu attendu sont les suivants
 
 
 1. Page d'accueil du wiki Github avec table des matières, renvoyant aux autres pages du dossier
+[[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki)
 
 1. Une demi-page de présentation de projet de recherche et du questionnement envisagé
 
