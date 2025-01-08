@@ -1,6 +1,6 @@
 # Livrables
 
-Les objectifs du cours relatifs au rendu attendu sont les suivants
+Les objectifs du cours relatifs aux livrables attendus sont les suivants : 
 
 
 1. Page d'accueil du wiki Github avec table des matières, renvoyant aux autres pages du dossier
