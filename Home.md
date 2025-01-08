@@ -1,4 +1,6 @@
 # Etude sur les militants pour la paix
+> [!IMPORTANT]
+> Le détail des rendus du cours sont disponibles dans une page dédiée aux [objectifs](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Objectifs-du-cours).
 
 ## Introduction
 
