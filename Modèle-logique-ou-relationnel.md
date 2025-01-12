@@ -4,11 +4,11 @@ Ce modèle est issu de la transcription sous forme relationnelle du modèle conc
 
 person(pk_person, name, origin, definition, gender, death_date, source)
 
-pursuit(pk_pursuit, fk_person, fk_occupation, fk_organization, begin_date, end_date, sources)
+pursuit(pk_pursuit, fk_person, fk_occupation, fk_organization, begin_date, end_date, source)
 
 occupation(pk_occupation, name, definition)
 
-membership(pk_membership, beginning_date, end_date, sources, fk_person, fk_person)
+membership(pk_membership, beginning_date, end_date, source, fk_person, fk_person)
 
 organization(pk_organization, fk_geographical_place, name, definition)
 
@@ -20,7 +20,7 @@ publication(pk_publication, fk_person, publication_year)
 
 document(pk_document, fk_publication, title, bibliography)
 
-obtainment(pk_obtainment, date, sources, fk_person, fk_award)
+obtainment(pk_obtainment, date, source, fk_person, fk_award)
 
-award(pk_award, definition, sources)
+award(pk_award, definition, source)
 
