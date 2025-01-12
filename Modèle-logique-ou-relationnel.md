@@ -2,7 +2,7 @@ Ce modèle est issu de la transcription sous forme relationnelle du modèle conc
 
 
 
-person(pk_person, name, origin, definition, gender, death_date, sources)
+person(pk_person, name, origin, definition, gender, death_date, source)
 
 pursuit(pk_pursuit, fk_person, fk_occupation, fk_organization, begin_date, end_date, sources)
 
@@ -12,7 +12,7 @@ membership(pk_membership, beginning_date, end_date, sources, fk_person, fk_perso
 
 organization(pk_organization, fk_geographical_place, name, definition)
 
-birth(pk_birth, date, sources, fk_geographical_place, fk_person)
+birth(pk_birth, date, source, fk_geographical_place, fk_person)
 
 geographical_place(pk_geographical_place, name, definition, longitude, latitude)
 
