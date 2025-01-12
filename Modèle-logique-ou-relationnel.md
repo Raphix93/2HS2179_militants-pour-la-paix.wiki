@@ -14,7 +14,7 @@ organization(pk_organization, fk_geographical_place, name, definition)
 
 birth(pk_birth, date, source, fk_geographical_place, fk_person)
 
-geographical_place(pk_geographical_place, name, definition, longitude, latitude)
+geographical_place(pk_geographical_place, name, definition, geocrss, source)
 
 publication(pk_publication, fk_person, publication_year)
 
