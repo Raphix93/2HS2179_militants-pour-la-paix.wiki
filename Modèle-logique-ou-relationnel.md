@@ -22,5 +22,5 @@ document(pk_document, fk_publication, title, bibliography)
 
 obtainment(pk_obtainment, date, sources, fk_person, fk_award)
 
-award(pk_award, fk_obtainment, definition, sources)
+award(pk_award, definition, sources)
 
