@@ -14,7 +14,7 @@ Tout être humain présent dans les données de cette étude. Il s'agit d'une cl
 * Les sources de la notice
 
 ## Relations
-Chaque personne (_person_) est associée à une seule naissance (_birth_) reliée à une localisation (_geographical_place_). Une personne (_person_) peut également être affiliée à une ou plusieurs organisations (_organzazion_) en tant que membre (_membership_). Une personne (_person_) peut avoir des publications (_publication_) ou des prix, distinctions (_award_) en lien avec ses activités militantes.
+Chaque personne (_person_) est associée à une seule naissance (_birth_) reliée à une localisation (_geographical_place_). Une personne (_person_) peut également être affiliée à une ou plusieurs organisations (_organzazion_) en tant que membre dans le cadre d'une activité (_pursuit_). Une personne (_person_) peut avoir des publications (_publication_) ou des prix, distinctions (_award_) en lien avec ses activités militantes.
 
 # Occupation
 Un métier ou tout autre type d'occupation, qu'elle soit associative ou militante. Il s'agit d'une classe objet (persistent item).
@@ -49,16 +49,6 @@ Il s'agit d'une classe objet (persistent item).
 
 ## Relations
 Une organisation (_organization_) doit être localisé avec une localisation géographique (_geographical_place_). Une organisation (_organization_) peut être lié à une ou plusieurs activités (_pursuit_).
-
-# Membership
-Appartenance d'une personne à une organisation durant une activité ou une période. Il s'agit d'une classe temporalité (temporal entity)
-
-## Propriétés
-* Date de début
-* Date de fin
-
-## Relations
-Membre (_Membership_) met en relation une personne (_person_) à une organisation (_organization_). 
 
 # Geographical_place
 Portion déterminée de l'espace, peut être un pays, une ville. 
