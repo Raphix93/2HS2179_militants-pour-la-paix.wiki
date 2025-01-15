@@ -27,7 +27,7 @@ La visualisation des données suivante est issue de l'analyse des données de ma
 
 ![Distribution des militants pour la paix par années de naissance entre 1800 et 2000](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/birth_years_plt_20241216.png)
 
-L'on peut constater une nette augmentation de ce militantisme pacifique de la part de personnes nées aux alentours des périodes de conflits en occident notamment les Guerres mondiales.
+L'on peut constater une nette augmentation de ce militantisme pacifique de la part de personnes nées aux alentours des périodes de conflits en occident notamment la guerre franco-allemande de 1870 et les Guerres mondiales.
 
 ## Nationalité
 
