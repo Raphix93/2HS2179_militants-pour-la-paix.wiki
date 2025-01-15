@@ -2,6 +2,8 @@ Cette page contient le commentaire du modèle conceptuel de cette étude. Les ob
 
 ![diagramme](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/diagramme/diagramme.png)
 
+***
+
 # Person
 Tout être humain présent dans les données de cette étude. Il s'agit d'une classe objet (persistent item).
 
@@ -16,6 +18,8 @@ Tout être humain présent dans les données de cette étude. Il s'agit d'une cl
 ## Relations
 Chaque personne (_person_) est associée à une seule naissance (_birth_) reliée à une localisation (_geographical_place_). Une personne (_person_) peut également être affiliée à une ou plusieurs organisations (_organzazion_) en tant que membre dans le cadre d'une activité (_pursuit_). Une personne (_person_) peut avoir des publications (_publication_) ou des prix, distinctions (_award_) en lien avec ses activités militantes.
 
+***
+
 # Occupation
 Un métier ou tout autre type d'occupation, qu'elle soit associative ou militante. Il s'agit d'une classe objet (persistent item).
 
@@ -26,6 +30,8 @@ Un métier ou tout autre type d'occupation, qu'elle soit associative ou militant
 
 ## Relations
 L'occupation (_occupation_) a une ou plusieurs activités (_pursuit_) la reliant à une personne (_person_). 
+
+***
 
 # Pursuit
 Le fait d'avoir telles occupation ou activité durant telle période. 
@@ -39,6 +45,8 @@ Il s'agit d'une classe temporalité (temporal entity).
 ## Relations
 Une activité (_pursuit_) comprend une et une seule personne (_person_), une et une seule occupation (_occupation_) (ces deux relations sont nécessaires) et éventuellement on peut associer une (et une seule) organisation (_organization_) auprès de laquelle l'activité est exercée.
 
+***
+
 # Organization
 Association, groupement, collectif qui se propose des buts ou objectifs déterminés, peut être à but lucratif ou nom, publique ou privée. 
 Il s'agit d'une classe objet (persistent item).
@@ -49,6 +57,8 @@ Il s'agit d'une classe objet (persistent item).
 
 ## Relations
 Une organisation (_organization_) doit être localisé avec une localisation géographique (_geographical_place_). Une organisation (_organization_) peut être lié à une ou plusieurs activités (_pursuit_).
+
+***
 
 # Geographical_place
 Portion déterminée de l'espace, peut être un pays, une ville. 
@@ -63,6 +73,8 @@ Il s'agit d'une classe objet (persistent item).
 ## Relations
 La localisation géographique (_Geographical_place_) localise une organisation (_organization_) ou localise la naissance (_birth_) d'une personne (_person_). 
 
+***
+
 # obtainment
 
 ## Propriétés
@@ -72,6 +84,8 @@ La localisation géographique (_Geographical_place_) localise une organisation (
 ## Relations
 
 L'optention _(obtainment)_ récompense une personne _(person)_ par un prix ou une distinction _(award)_. Il s'agit d'une classe temporalité (temporal entity).
+
+***
 
 # award
 
