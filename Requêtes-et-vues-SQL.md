@@ -21,20 +21,25 @@ JOIN
     award a ON o.fk_award = a.pk_award
 ORDER BY o.date
 ```
-# Requête 2 : vue "pursuit"
+# Requête 2 : vue "Emploi"
 
 ## Description
 Création d'une vue SQL regroupant les personnes (_person_) et leurs occupations (_occupation_)
 
 ## Code
 ```
-SELECT p.pk_person,
-       p.label,
-       o.pk_occupation,
-       o.label
-  FROM person p
-       JOIN
-       pursuit pu ON p.pk_person = pu.fk_person
-       JOIN
-       occupation o ON o.pk_occupation = pu.fk_occupation
+SELECT 
+    p.name AS person_name,
+    purs.begin_date AS pursuit_start_date,
+    purs.end_date AS pursuit_end_date,
+    org.name AS organization_name,
+    occ.name AS occupation_name
+FROM 
+    person p
+INNER JOIN 
+    pursuit purs ON p.pk_person = purs.fk_person
+INNER JOIN 
+    occupation occ ON purs.fk_occupation = occ.pk_occupation
+INNER JOIN 
+    organization org ON purs.fk_organization = org.pk_organization
 ```
