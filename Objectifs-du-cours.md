@@ -22,7 +22,7 @@ Les objectifs du cours relatifs aux livrables attendus sont les suivants :
 
 1. Une ou deux vues SQL qui rendent permanentes et directement accessible les une ou deux requêtes SQL [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Requêtes-et-vues-SQL)
 
-1. Un fichier CSV exporté de la base de données grâce à une requête SQL, ou à une vue, comprenant éventuellement une visualisation dans un tableur (Excel ou Calc).
+1. Un fichier CSV exporté de la base de données grâce à une requête SQL, ou à une vue, comprenant éventuellement une visualisation dans un tableur (Excel ou Calc).[[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/tree/main/data/Export)
 
 > [!NOTE]
 > Ce socle de base permet d'atteindre la note de 5.
