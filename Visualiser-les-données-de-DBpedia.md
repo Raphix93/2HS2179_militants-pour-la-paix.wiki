@@ -29,6 +29,14 @@ La visualisation des données suivante est issue de l'analyse des données de ma
 
 L'on peut constater une nette augmentation de ce militantisme pacifique de la part de personnes nées aux alentours des périodes de conflits en occident notamment la guerre franco-allemande de 1870 et les Guerres mondiales.
 
+## Occupation
+
+Le graphique suivant montre les activités des militants pour la paix.
+
+![Visualisation des occupations](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/occupation.png)
+
+L'on peut observer évidement des activités de militantisme qui ressort clairement mais également des occupations professionnel proche de l'expression des idées tel que journaliste, auteur, philosophe.
+
 ## Nationalité
 
 ```
