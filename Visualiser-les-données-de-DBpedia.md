@@ -31,6 +31,30 @@ L'on peut constater une nette augmentation de ce militantisme pacifique de la pa
 
 ## Occupation
 
+Bien que méritant une phase plus longue de curation des données, l'analyse des occupations qui suit est effectuée à partir des données de la requête suivante : 
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT (?o1 AS ?subject_uri) (dbo:occupation as ?property_uri) (?target AS ?object_uri)  (?name as ?label)
+#(COUNT(*) AS ?effectif) 
+WHERE {
+SELECT DISTINCT ?o1 ?target (str(?label) as ?name)
+WHERE { 
+    dbr:List_of_peace_activists ?p ?o1.
+    ?o1 a dbo:Person;
+    dbp:birthDate | dbo:birthDate ?birthDate;
+    dbp:occupation | dbo:occupation ?target.
+?target rdfs:label ?label.
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+    FILTER ( (?birthYear >= 1800   )  && LANG(?label) = 'en') 
+        }
+ORDER BY ?birthYear
+}
+```
+
 Le graphique suivant montre les activités des militants pour la paix.
 
 ![Visualisation des occupations](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/occupation.png)
