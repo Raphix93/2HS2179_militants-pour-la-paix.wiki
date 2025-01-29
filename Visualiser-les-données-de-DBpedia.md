@@ -31,7 +31,7 @@ L'on peut constater une nette augmentation de ce militantisme pacifique de la pa
 
 ## Occupation
 
-Bien que méritant une phase plus longue de curation des données, l'analyse des occupations qui suit est effectuée à partir des données de la requête suivante : 
+L'analyse des occupations qui suit est effectuée à partir des données de la requête suivante : 
 
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
@@ -55,7 +55,7 @@ ORDER BY ?birthYear
 }
 ```
 
-Le graphique suivant montre les activités des militants pour la paix.
+Bien que méritant une phase plus longue de curation des données, le graphique suivant montre les activités des militants pour la paix.
 
 ![Visualisation des occupations](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/occupation.png)
 
