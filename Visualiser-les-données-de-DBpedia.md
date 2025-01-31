@@ -21,7 +21,7 @@ WHERE {
 }
 ORDER BY ?birthYear
 ```
-Nous avons un effectif (le 08.12.2024) de 369 personnes à étudier. Une première question intéressante pourrait être l'analyse de la distribution des dates de naissances. Un script python sera utilisé pour l'analyse et la visualisation de la distribution. Le script est disponible sous "data_analyse/dbp_annees_de_naissance_exploration.ipynb".
+Nous avons un effectif (le 08.12.2024) de 369 personnes à étudier. Une première question intéressante pourrait être l'analyse de la distribution des dates de naissance. Un script python sera utilisé pour l'analyse et la visualisation de la distribution. Le script est disponible sous "data_analyse/dbp_annees_de_naissance_exploration.ipynb".
 
 La visualisation des données suivante est issue de l'analyse des données de ma base de données sur les militants de la paix entre 1800 et 2000. 
 
@@ -61,7 +61,7 @@ Bien que méritant une phase plus longue de curation des données, le graphique 
 
 ![Visualisation des occupations](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/occupation.png)
 
-L'on peut observer évidement des activités de militantisme qui ressort clairement mais également des occupations professionnel proche de l'expression des idées tel que journaliste, auteur, philosophe.
+L'on peut observer évidemment des activités de militantisme qui ressort clairement, mais également des occupations professionnelles proches de l'expression des idées tel que journaliste, auteur, philosophe.
 
 ***
 
