@@ -4,6 +4,7 @@
 > Effectif de la liste (08.12.2024) : 369 personnes
 
 Lien vers les fichiers d'import [csv](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/tree/main/data/Import)
+
 Lien vers la [base de données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data/peace_import_auto.db) 
 
 Cette requête SPARQL extrait les personnes (?o1) associées à la ressource List_of_peace_activists sur DBpedia en conservant leurs sources sous la forme d'un uri (?subject_uri). Elle récupère leur année de naissance (?birthYear), calculée à partir de leur date de naissance, ainsi que leur label en anglais (?label). Les résultats incluent uniquement les individus nés après 1800 et sont triés par année de naissance croissante.
@@ -73,6 +74,7 @@ VACUUM;
 # Importer les personnes
 
 Lien vers les fichiers d'import [csv](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/tree/main/data/Import)
+
 Lien vers la [base de données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data/peace_import_auto.db) 
 
 ## Chercher les doublons
@@ -113,6 +115,7 @@ FROM person p ;
 # Importer les occupations
 
 Lien vers les fichiers d'import [csv](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/tree/main/data/Import)
+
 Lien vers la [base de données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data/peace_import_auto.db) 
 
 ## Liste des occupations
