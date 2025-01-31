@@ -1,6 +1,7 @@
 Ce modèle est issu de la transcription sous forme relationnelle du modèle conceptuel de cette étude.
 
 
+***
 
 person(pk_person, name, origin, definition, gender, death_date, source)
 
