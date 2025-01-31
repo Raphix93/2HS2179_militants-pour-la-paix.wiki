@@ -31,7 +31,7 @@ On peut ajouter à ce dossier de base quelques éléments qui permettent d'avoir
 
 1. une ou plusieurs pages comprenant des requêtes SPARQL et décrivant une démarche de collecte de l'information utile aux fins de la recherche [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Explorer-DBpedia)
 
-1. l'exportation sous forme de CSV des résultats de ces requêtes et l'importation dans la base de données SQLite sous forme d'une table par fichier ou CSV [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data/peace_import_auto.db)
+1. l'exportation sous forme de CSV des résultats de ces requêtes et l'importation dans la base de données SQLite sous forme d'une table par fichier ou CSV [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/DBpedia-importation-des-données)
 
 1. l’adaptation des deux notebooks Jupyter présentés au cours à son propre sujet, ainsi qu’une distribution dans le temps des années de naissance des personnes, et éventuellement de leur nationalité ou métier, etc. [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Visualiser-les-données-de-DBpedia)
 
