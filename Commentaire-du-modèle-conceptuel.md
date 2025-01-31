@@ -9,10 +9,10 @@ Tout être humain présent dans les données de cette étude. Il s'agit d'une cl
 
 ## Propriétés
 * Le nom
-* L'origin
-* La definition
+* L'origine
+* La définition
 * Le genre
-* Eventuellement la date de mort
+* Éventuellement la date de mort
 * Les sources de la notice
 
 ## Relations
@@ -21,7 +21,7 @@ Chaque personne (_person_) est associée à une seule naissance (_birth_) relié
 ***
 
 # Occupation
-Un métier ou tout autre type d'occupation, qu'elle soit associative ou militante. Il s'agit d'une classe objet (persistent item).
+Un métier ou tout autre type d'occupation qu'elle soit associative ou militante. Il s'agit d'une classe objet (persistent item).
 
 ## Propriétés
 
@@ -48,7 +48,7 @@ Une activité (_pursuit_) comprend une et une seule personne (_person_), une et 
 ***
 
 # Organization
-Association, groupement, collectif qui se propose des buts ou objectifs déterminés, peut être à but lucratif ou nom, publique ou privée. 
+Association, groupement, collectif qui se propose des buts ou objectifs déterminés, peut être à but lucratif ou non, publique ou privée. 
 Il s'agit d'une classe objet (persistent item).
 
 ## Propriétés
@@ -56,12 +56,12 @@ Il s'agit d'une classe objet (persistent item).
 * La définition
 
 ## Relations
-Une organisation (_organization_) doit être localisé avec une localisation géographique (_geographical_place_). Une organisation (_organization_) peut être lié à une ou plusieurs activités (_pursuit_).
+Une organisation (_organization_) doit être localisée avec une localisation géographique (_geographical_place_). Une organisation (_organization_) peut être liée à une ou plusieurs activités (_pursuit_).
 
 ***
 
 # Geographical_place
-Portion déterminée de l'espace, peut être un pays, une ville. 
+Portion déterminée de l'espace, elle peut être un pays, une ville. 
 Il s'agit d'une classe objet (persistent item).
 
 ## Propriétés
@@ -83,7 +83,7 @@ La localisation géographique (_Geographical_place_) localise une organisation (
 
 ## Relations
 
-L'optention _(obtainment)_ récompense une personne _(person)_ par un prix ou une distinction _(award)_. Il s'agit d'une classe temporalité (temporal entity).
+L'obtention _(obtainment)_ récompense une personne _(person)_ par un prix ou une distinction _(award)_. Il s'agit d'une classe temporalité (temporal entity).
 
 ***
 
@@ -96,3 +96,25 @@ L'optention _(obtainment)_ récompense une personne _(person)_ par un prix ou un
 ## Relations
 
 Un _award_ est une distinction ou un prix récompensant une personne _(person)_ lors d'une obtention _(obtainment)_. Il s'agit d'une classe objet (persistent item).
+
+***
+# document
+
+## Propriétés
+* titre
+* author
+* source
+
+## Relations
+Un _document_ est un ouvrage rédigé par une person _(person)_ a une _publication_. Il s'agit d'une classe objet (persistent item).
+
+***
+# publication
+
+## Propriétés
+* publication year
+
+## Relations
+La _publication_ est relative à un _document_ en lien avec une personne _(person)_. Il s'agit d'une classe temporalité (temporal entity).
+
+
