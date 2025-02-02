@@ -1,5 +1,7 @@
 Cette page contient les requêtes des vues `SQL` les plus utilisées dans le cadre de cette étude.
 
+La base de données : [peace_import_manuel.db](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data/peace_import_manuel.db)
+
 # Requête 1 : vue "distinction"
 
 ## Description
