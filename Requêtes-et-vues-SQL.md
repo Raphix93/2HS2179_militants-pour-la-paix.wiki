@@ -49,4 +49,4 @@ INNER JOIN
     organization org ON purs.fk_organization = org.pk_organization
 ```
 
-Un export en csv et format excel est disponible [ici](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/tree/main/data/Export)
+Un export en `csv` et format `Excel` est disponible [ici](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/tree/main/data/Export)
