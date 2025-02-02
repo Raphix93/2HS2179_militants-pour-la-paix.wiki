@@ -25,11 +25,11 @@ La méthodologie utilisée dans le cadre de ce projet est la suivante :
 * Définition des classes de mon projet et des relations entre celles-ci
 * Conception d'un modèle conceptuel des données disponibles
 * Conception d'un modèle logique des données en vue de la création de la base de données
-* Création d'une base de données relationnelle avec sqlite 
-* Export des données à partir de requête SPARQL sur dbpedia
-* Import et curation des données en utilisant la base de données sqlite et l'interface Dbeaver
-* Interrogation des données en créant des vues SQL pour répondre à des questions de recherche
-* Analyse des données et visualisations de celle-ci par l'intermédiaire de scripts python sous forme de Jupyter notebook
+* Création d'une base de données relationnelle avec `sqlite` 
+* Export des données à partir de requête `SPARQL` sur `dbpedia`
+* Import et curation des données en utilisant la base de données `sqlite` et l'interface `Dbeaver`
+* Interrogation des données en créant des vues `SQL` pour répondre à des questions de recherche
+* Analyse des données et visualisations de celle-ci par l'intermédiaire de scripts `python` sous forme de `Jupyter notebook`
 
 ## Système d'information
 
