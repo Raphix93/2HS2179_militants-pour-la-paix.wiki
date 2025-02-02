@@ -1,5 +1,8 @@
 # Analyse des données importées depuis DBpedia
 
+> [!Note]
+> Tous le code utilisé pour l'analyse et la visualisation de données a été effectué sur `Visual Studio Code` en installant les librairies `python` avec des commandes `shell`. Je n'ai pas utilisé l'environnement `python` proposé par l'EPFL.
+
 ## Naissances
 
 L'analyse des données est issue de l'extraction des données de DBpedia avec la requête suivante : 
@@ -56,12 +59,14 @@ BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
 ORDER BY ?birthYear
 }
 ```
+> [!IMPORTANT]
+> Les données sur les occupations sont partielles. Une phase de curation de données est encore nécessaire.
 
-Bien que méritant une phase plus longue de curation des données, le graphique suivant montre les activités des militants pour la paix.
+Le graphique suivant montre les activités des militants pour la paix.
 
 ![Visualisation des occupations](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/occupation.png)
 
-Une visualisation alternative en nuage de mots est également possible et plus digeste visuellement : 
+Une visualisation alternative en nuage de mots est également possible en `python` grâce à la librairie `wordcloud` et plus digeste visuellement : 
 
 ![wordcloud](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/wordcloud_occupation_20250202.png)
 
