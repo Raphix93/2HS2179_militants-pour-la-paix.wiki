@@ -66,7 +66,7 @@ L'on peut observer évidemment des activités de militantisme qui ressort claire
 ***
 
 ## Nationalité
-
+L'analyse des occupations qui suit est effectuée à partir des données de la requête suivante :
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
@@ -98,3 +98,10 @@ BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
 ORDER BY ?birthYear
 }
 ```
+> [!IMPORTANT]
+> Les données sur les nationalités sont partielles. Une phase de curation de données est encore nécessaire.
+
+La visualisation suivante montre la distribution des nationalités les plus représentatives des militants pacifiques (supérieur à 10 occurrences)
+
+![Visualisation des nationalités ](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/natio_code_birth_year_20241209.png)
+
