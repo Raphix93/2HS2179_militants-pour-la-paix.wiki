@@ -24,7 +24,9 @@ WHERE {
 }
 ORDER BY ?birthYear
 ```
-Nous avons un effectif (le 08.12.2024) de 369 personnes à étudier. Une première question intéressante pourrait être l'analyse de la distribution des dates de naissance. Un script python sera utilisé pour l'analyse et la visualisation de la distribution. Le script est disponible sous "data_analyse/dbp_annees_de_naissance_exploration.ipynb".
+Nous avons un effectif (le 08.12.2024) de 369 personnes à étudier. Une première question intéressante pourrait être l'analyse de la distribution des dates de naissance. Un script `python` sera utilisé pour l'analyse et la visualisation de la distribution. 
+
+Le `Jupyter notebook` est disponible : [dbp_annees_de_naissance_exploration_10ans.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dbp_annees_de_naissance_exploration_10ans.ipynb)
 
 La visualisation des données suivante est issue de l'analyse des données de ma base de données sur les militants de la paix entre 1800 et 2000. 
 
@@ -62,6 +64,8 @@ ORDER BY ?birthYear
 > [!IMPORTANT]
 > Les données sur les occupations sont partielles. Une phase de curation de données est encore nécessaire.
 
+Le `Jupyter notebook` est disponible : https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dpb_countries_births.ipynb
+
 Le graphique suivant montre les activités des militants pour la paix.
 
 ![Visualisation des occupations](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/occupation.png)
@@ -75,6 +79,7 @@ L'on peut observer évidemment des activités de militantisme qui ressort claire
 ***
 
 ## Nationalité
+
 L'analyse des occupations qui suit est effectuée à partir des données de la requête suivante :
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
@@ -109,6 +114,8 @@ ORDER BY ?birthYear
 ```
 > [!IMPORTANT]
 > Les données sur les nationalités sont partielles. Une phase de curation de données est encore nécessaire.
+
+Le `Jupyter notebook` est disponible : [dpb_countries_births.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dpb_countries_births.ipynb)
 
 La visualisation suivante montre la distribution des nationalités chez les militants pacifiques présents dans mon étude.
 
