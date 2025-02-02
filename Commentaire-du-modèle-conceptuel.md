@@ -26,7 +26,6 @@ Un métier ou tout autre type d'occupation qu'elle soit associative ou militante
 ## Propriétés
 
 * Le nom
-* La définition
 
 ## Relations
 L'occupation (_occupation_) a une ou plusieurs activités (_pursuit_) la reliant à une personne (_person_). 
