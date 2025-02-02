@@ -61,6 +61,10 @@ Bien que méritant une phase plus longue de curation des données, le graphique 
 
 ![Visualisation des occupations](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/occupation.png)
 
+Une visualisation alternative en nuage de mots est également possible et plus digeste visuellement : 
+
+![wordcloud](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/wordcloud_occupation_20250202.png)
+
 L'on peut observer évidemment des activités de militantisme qui ressort clairement, mais également des occupations professionnelles proches de l'expression des idées tel que journaliste, auteur, philosophe.
 
 ***
