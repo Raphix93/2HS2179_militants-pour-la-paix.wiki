@@ -64,7 +64,7 @@ ORDER BY ?birthYear
 > [!IMPORTANT]
 > Les données sur les occupations sont partielles. Une phase de curation de données est encore nécessaire.
 
-Le `Jupyter notebook` est disponible : https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dpb_countries_births.ipynb
+Le `Jupyter notebook` est disponible : [dpb_countries_births.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dpb_countries_births.ipynb)
 
 Le graphique suivant montre les activités des militants pour la paix.
 
