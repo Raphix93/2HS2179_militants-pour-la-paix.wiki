@@ -1,7 +1,7 @@
 # Analyse des données importées depuis DBpedia
 
 > [!Note]
-> Tous le code utilisé pour l'analyse et la visualisation de données a été effectué sur `Visual Studio Code` en installant les librairies `python` avec la console de commande ou `shell` avec la commande `python -m pip [nom de la librairie]`. Je n'ai pas utilisé l'environnement `python` proposé par l'EPFL dans le cadre de ce cours.
+> Tous le code utilisé pour l'analyse et la visualisation de données a été effectué sur `Visual Studio Code` en installant les librairies `python` avec la console de commande ou `shell` et en utilisant la commande `python -m pip install [nom de la librairie]`. Je n'ai pas utilisé l'environnement `python` proposé par l'EPFL dans le cadre de ce cours afin d'être méthodologiquement indépendant sur le long terme.
 
 ## Naissances
 
