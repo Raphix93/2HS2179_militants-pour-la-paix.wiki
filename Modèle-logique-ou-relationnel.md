@@ -1,5 +1,6 @@
 Ce modèle est issu de la transcription sous forme relationnelle du modèle conceptuel de cette étude.
 
+Cette structure sera intégrée à la base de données : [peace_import_manuel.db](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data/peace_import_manuel.db)
 
 ***
 
