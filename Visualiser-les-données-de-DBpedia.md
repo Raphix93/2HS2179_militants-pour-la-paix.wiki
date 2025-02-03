@@ -1,7 +1,7 @@
 # Analyse des données importées depuis DBpedia
 
 > [!Note]
-> Tous le code utilisé pour l'analyse et la visualisation de données a été effectué sur `Visual Studio Code` en installant les librairies `python` avec des commandes `shell`. Je n'ai pas utilisé l'environnement `python` proposé par l'EPFL.
+> Tous le code utilisé pour l'analyse et la visualisation de données a été effectué sur `Visual Studio Code` en installant les librairies `python` avec la console de commande ou `shell` avec la commande `python -m pip [nom de la librairies]`. Je n'ai pas utilisé l'environnement `python` proposé par l'EPFL dans le cadre de ce cours.
 
 ## Naissances
 
@@ -26,7 +26,7 @@ ORDER BY ?birthYear
 ```
 Nous avons un effectif (le 08.12.2024) de 369 personnes à étudier. Une première question intéressante pourrait être l'analyse de la distribution des dates de naissance. Un script `python` sera utilisé pour l'analyse et la visualisation de la distribution. 
 
-Le `Jupyter notebook` est disponible : [dbp_annees_de_naissance_exploration_10ans.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dbp_annees_de_naissance_exploration_10ans.ipynb)
+Le `Jupyter notebook` est disponible : [dbp_annees_de_naissance.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dbp_annees_de_naissance.ipynb)
 
 La visualisation des données suivante est issue de l'analyse des données de ma base de données sur les militants de la paix entre 1800 et 2000. 
 
@@ -64,17 +64,17 @@ ORDER BY ?birthYear
 > [!IMPORTANT]
 > Les données sur les occupations sont partielles. Une phase de curation de données est encore nécessaire.
 
-Le `Jupyter notebook` est disponible : [dpb_countries_births.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dpb_countries_births.ipynb)
+Le `Jupyter notebook` est disponible : [dbp_occupation.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dbp_occupation.ipynb)
 
 Le graphique suivant montre les activités des militants pour la paix.
 
 ![Visualisation des occupations](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/occupation.png)
 
-Une visualisation alternative en nuage de mots est également possible en `python` grâce à la librairie `wordcloud` et plus digeste visuellement : 
+Une visualisation alternative en nuage de mots plus digeste visuellement est également possible en `python` grâce à la librairie `wordcloud`: 
 
 ![wordcloud](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/wordcloud_occupation_20250202.png)
 
-L'on peut observer évidemment des activités de militantisme qui ressort clairement, mais également des occupations professionnelles proches de l'expression des idées tel que journaliste, auteur, philosophe.
+L'on peut observer évidemment des activités de militantisme qui ressort clairement, mais également des occupations professionnelles proches de l'expression des idées telle que journaliste, auteur, philosophe ou encore politicien, soit liées aux sciences humaines ou politiques.
 
 ***
 
@@ -115,7 +115,7 @@ ORDER BY ?birthYear
 > [!IMPORTANT]
 > Les données sur les nationalités sont partielles. Une phase de curation de données est encore nécessaire.
 
-Le `Jupyter notebook` est disponible : [dpb_countries_births.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dpb_countries_births.ipynb)
+Le `Jupyter notebook` est disponible : [dbp_countries_births.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dbp_countries_births.ipynb)
 
 La visualisation suivante montre la distribution des nationalités chez les militants pacifiques présents dans mon étude.
 
