@@ -7,7 +7,7 @@ person(pk_person, name, origin, definition, gender, death_date, source)
 
 pursuit(pk_pursuit, fk_person, fk_occupation, fk_organization, begin_date, end_date, source)
 
-occupation(pk_occupation, name, definition)
+occupation(pk_occupation, name)
 
 organization(pk_organization, fk_geographical_place, name, definition)
 
