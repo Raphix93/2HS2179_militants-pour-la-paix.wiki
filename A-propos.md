@@ -1,6 +1,8 @@
 # Master en Patrimoine régional et humanités numériques
 
-![logo unine](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/image/unine_logo_couleur.png)
+<p align = "center">
+<img wdth="200" src= "https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/image/Num1.jpg" alt="image Master">
+</p>
 
 Ce projet de recherche est effectué dans le cadre du cours [Humanités numériques I : Production et gestion des données](https://www10.unine.ch/desc_data/plans2024-2025/plan_2024-2025_2HS2179.pdf)
 
