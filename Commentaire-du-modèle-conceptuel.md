@@ -1,4 +1,5 @@
-Cette page contient le commentaire du modèle conceptuel de cette étude. Les objets de l'étude sont nommés en anglais et seront importés ainsi dans la base de données.
+Cette page contient le commentaire du modèle conceptuel de cette étude. Les objets de l'étude sont nommés en anglais et seront importés ainsi dans la base de données : [peace_import_manuel.db](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data/peace_import_manuel.db)
+.
 
 ![diagramme](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/diagramme/diagramme.png)
 
