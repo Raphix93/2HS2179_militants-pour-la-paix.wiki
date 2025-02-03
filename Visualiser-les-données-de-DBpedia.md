@@ -1,7 +1,7 @@
 # Analyse des données importées depuis DBpedia
 
 > [!Note]
-> Tous le code utilisé pour l'analyse et la visualisation de données a été effectué sur `Visual Studio Code` en installant les librairies `python` avec la console de commande ou `shell` avec la commande `python -m pip [nom de la librairies]`. Je n'ai pas utilisé l'environnement `python` proposé par l'EPFL dans le cadre de ce cours.
+> Tous le code utilisé pour l'analyse et la visualisation de données a été effectué sur `Visual Studio Code` en installant les librairies `python` avec la console de commande ou `shell` avec la commande `python -m pip [nom de la librairie]`. Je n'ai pas utilisé l'environnement `python` proposé par l'EPFL dans le cadre de ce cours.
 
 ## Naissances
 
@@ -33,48 +33,6 @@ La visualisation des données suivante est issue de l'analyse des données de ma
 ![Distribution des militants pour la paix par années de naissance entre 1800 et 2000](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/birth_years_plt_20241216.png)
 
 L'on peut constater une nette augmentation de ce militantisme pacifique de la part de personnes nées aux alentours des périodes de conflits en occident notamment la guerre franco-allemande de 1870 et les Guerres mondiales.
-
-***
-
-## Occupation
-
-L'analyse des occupations qui suit est effectuée à partir des données de la requête suivante : 
-
-```
-PREFIX dbr: <http://dbpedia.org/resource/>
-PREFIX dbp: <http://dbpedia.org/property/>
-PREFIX dbo: <http://dbpedia.org/ontology/>
-PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
-SELECT DISTINCT (?o1 AS ?subject_uri) (dbo:occupation as ?property_uri) (?target AS ?object_uri)  (?name as ?label)
-#(COUNT(*) AS ?effectif) 
-WHERE {
-SELECT DISTINCT ?o1 ?target (str(?label) as ?name)
-WHERE { 
-    dbr:List_of_peace_activists ?p ?o1.
-    ?o1 a dbo:Person;
-    dbp:birthDate | dbo:birthDate ?birthDate;
-    dbp:occupation | dbo:occupation ?target.
-?target rdfs:label ?label.
-BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
-    FILTER ( (?birthYear >= 1800   )  && LANG(?label) = 'en') 
-        }
-ORDER BY ?birthYear
-}
-```
-> [!IMPORTANT]
-> Les données sur les occupations sont partielles. Une phase de curation de données est encore nécessaire.
-
-Le `Jupyter notebook` est disponible : [dbp_occupation.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dbp_occupation.ipynb)
-
-Le graphique suivant montre les activités des militants pour la paix.
-
-![Visualisation des occupations](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/occupation.png)
-
-Une visualisation alternative en nuage de mots plus digeste visuellement est également possible en `python` grâce à la librairie `wordcloud`: 
-
-![wordcloud](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/wordcloud_occupation_20250202.png)
-
-L'on peut observer évidemment des activités de militantisme qui ressort clairement, mais également des occupations professionnelles proches de l'expression des idées telle que journaliste, auteur, philosophe ou encore politicien, soit liées aux sciences humaines ou politiques.
 
 ***
 
@@ -125,4 +83,48 @@ La visualisation suivante montre la variation de la présence de militant pour l
 
 ![Visualisation des nationalités](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/natio_code_birth_period_20241216.png)
 
+Les précédentes visualisations tendent à montrer une hausse du militantisme pacifique chez des sujets ayant connu des périodes de conflit, par exemple : guerre mondiale, guerre de Sécession aux États-Unis, guerre franco-allemande de 1870.
+
+
+***
+
+## Occupation
+
+L'analyse des occupations qui suit est effectuée à partir des données de la requête suivante : 
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT (?o1 AS ?subject_uri) (dbo:occupation as ?property_uri) (?target AS ?object_uri)  (?name as ?label)
+#(COUNT(*) AS ?effectif) 
+WHERE {
+SELECT DISTINCT ?o1 ?target (str(?label) as ?name)
+WHERE { 
+    dbr:List_of_peace_activists ?p ?o1.
+    ?o1 a dbo:Person;
+    dbp:birthDate | dbo:birthDate ?birthDate;
+    dbp:occupation | dbo:occupation ?target.
+?target rdfs:label ?label.
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+    FILTER ( (?birthYear >= 1800   )  && LANG(?label) = 'en') 
+        }
+ORDER BY ?birthYear
+}
+```
+> [!IMPORTANT]
+> Les données sur les occupations sont partielles. Une phase de curation de données est encore nécessaire.
+
+Le `Jupyter notebook` est disponible : [dbp_occupation.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dbp_occupation.ipynb)
+
+Le graphique suivant montre les activités des militants pour la paix.
+
+![Visualisation des occupations](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/occupation.png)
+
+Une visualisation alternative en nuage de mots plus digeste visuellement est également possible en `python` grâce à la librairie `wordcloud`: 
+
+![wordcloud](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/wordcloud_occupation_20250202.png)
+
+L'on peut observer évidemment des activités de militantisme qui ressort clairement, mais également des occupations professionnelles proches de l'expression des idées telles que journaliste, auteur, philosophe ou encore politicien, soit des activités liées aux sciences humaines ou politiques.
 
