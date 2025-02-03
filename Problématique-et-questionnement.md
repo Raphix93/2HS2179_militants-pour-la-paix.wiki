@@ -5,7 +5,7 @@ Cette étude vise à une étude prosopographique d'une liste de militants pour l
 # Questions de recherche 
 
 * Quelles sont les origines des militants pour la paix ?
-* Quel est l'âge moyen des militants pour la paix ?
+* Quelles sont les années de naissances des militants pour la paix ?
 * Quelles étaient leurs activités en marge de leur militantisme ?
 * Durant leur vie, ont-ils été affiliés à des organisations ?
 * Leur militantisme, a-t-il été reconnu par un prix ou une distinction?
@@ -14,7 +14,7 @@ Cette étude vise à une étude prosopographique d'une liste de militants pour l
 # indicateurs
 
 * Origines géographiques
-* L'âge
+* Année de naissances
 * Formation
 * Appartenance à des institutions
 * Activités militantes
