@@ -83,8 +83,7 @@ La visualisation suivante montre la variation de la présence de militant pour l
 
 ![Visualisation des nationalités](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/natio_code_birth_period_20241216.png)
 
-Les précédentes visualisations tendent à montrer une hausse du militantisme pacifique chez des sujets ayant connu des périodes de conflit, par exemple : guerre mondiale, guerre de Sécession aux États-Unis, guerre franco-allemande de 1870.
-
+Les précédentes visualisations tendent à montrer une hausse du militantisme pacifique chez des sujets ayant connu des périodes de conflit, par exemple : guerre mondiale, guerre de Sécession aux États-Unis, guerre franco-allemande de 1870. Cependant, il s'agit juste d'une hypothèse à développer. L'état préliminaire de cette étude ne permet pas d'établir de conclusion.
 
 ***
 
