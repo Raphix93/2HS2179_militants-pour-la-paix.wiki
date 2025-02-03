@@ -117,7 +117,7 @@ ORDER BY ?birthYear
 
 Le `Jupyter notebook` est disponible : [dbp_countries_births.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/dbp_countries_births.ipynb)
 
-La visualisation suivante montre la distribution des nationalités chez les militants pacifiques présents dans mon étude.
+La visualisation suivante montre la distribution des principales nationalités chez les militants pacifiques présents dans mon étude.
 
 ![Visualisation des nationalités](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/data_analyse/pictures/natio_code_birth_year_20241209.png)
 
