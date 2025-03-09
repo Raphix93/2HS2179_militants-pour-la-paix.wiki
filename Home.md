@@ -50,3 +50,7 @@ La méthodologie utilisée dans le cadre de ce projet est la suivante :
 * [Explorer DBpedia](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Explorer-DBpedia)
 * [DBpedia importation des données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/DBpedia-importation-des-données)
 * [Visualisation des données de DBpedia](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Visualiser-les-données-de-DBpedia)
+
+### Exploration des données de Wikidata
+
+* [Explorer Wikidata](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Explorer-Wikidata)
