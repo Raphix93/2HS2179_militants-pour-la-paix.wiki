@@ -1,5 +1,7 @@
 # Livrables
 
+## Humanités numériques I
+
 Les objectifs du cours relatifs aux livrables attendus sont les suivants : 
 
 
@@ -37,3 +39,12 @@ On peut ajouter à ce dossier de base quelques éléments qui permettent d'avoir
 
 > [!IMPORTANT]
 > Le dossier et toutes ses parties, notamment les parties descriptives sous forme de texte, seront rédigée avec tout le soin nécessaire. La qualité de présentation du dossier, ainsi que celle de l'exposé lors de l'examen, sont importants en termes de résultat de l'évaluation.
+
+## Humanités numériques II
+
+* un dépôt GitHub dédié à son projet
+* une base de données RDF stockée sur un serveur Allegrograph et un export de la base de données compressé et déposé sur GitHub
+* un catalogue de questions de recherche et définition des objectifs du projet
+* une documentation du code SPARQL utilisé pour récupérer les données de Wikidata
+* 3 à 5 notebooks Jupyter qui document les analyses effectuées
+* 3 pages en markdown ou HTML qui contiennent les réponses à trois questionnements et résument la manière de les produire et quelques graphiques qui mettent en évidence des phénomènes ou évolutions
