@@ -1,4 +1,4 @@
-<p align="center">Raphaël Rollinet, Humanités numériques I : Production et gestion des données, semestre automne 2024-2025</p>
+<p align="center">Raphaël Rollinet, Humanités numériques I & II : Production et gestion des données / Analyse de données, 2024-2025</p>
 <p align="center">
 <a href="https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki">Home</a>
 <a href="https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/A-propos">A propos</a>
