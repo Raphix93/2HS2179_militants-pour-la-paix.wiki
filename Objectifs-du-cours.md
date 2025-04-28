@@ -42,9 +42,9 @@ On peut ajouter à ce dossier de base quelques éléments qui permettent d'avoir
 
 ## Humanités numériques II
 
-* un dépôt GitHub dédié à son projet
-* une base de données RDF stockée sur un serveur Allegrograph et un export de la base de données compressé et déposé sur GitHub
-* un catalogue de questions de recherche et définition des objectifs du projet
-* une documentation du code SPARQL utilisé pour récupérer les données de Wikidata
-* 3 à 5 notebooks Jupyter qui document les analyses effectuées
-* 3 pages en markdown ou HTML qui contiennent les réponses à trois questionnements et résument la manière de les produire et quelques graphiques qui mettent en évidence des phénomènes ou évolutions
+1. un dépôt GitHub dédié à son projet
+1. une base de données RDF stockée sur un serveur Allegrograph et un export de la base de données compressé et déposé sur GitHub
+1. un catalogue de questions de recherche et définition des objectifs du projet
+1. une documentation du code SPARQL utilisé pour récupérer les données de Wikidata
+1. 3 à 5 notebooks Jupyter qui document les analyses effectuées
+1. 3 pages en markdown ou HTML qui contiennent les réponses à trois questionnements et résument la manière de les produire et quelques graphiques qui mettent en évidence des phénomènes ou évolutions
