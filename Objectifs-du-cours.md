@@ -42,11 +42,11 @@ On peut ajouter à ce dossier de base quelques éléments qui permettent d'avoir
 
 ## Humanités numériques II
 
-1. un dépôt GitHub dédié à son projet
+1. un dépôt GitHub dédié à son projet [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki)
 
-1. une base de données RDF stockée sur un serveur Allegrograph et un export de la base de données compressé et déposé sur GitHub
+1. une base de données RDF stockée sur un serveur Allegrograph et un export de la base de données compressé et déposé sur GitHub [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/tree/main/data/triplestore)
 
-1. un catalogue de questions de recherche et définition des objectifs du projet
+1. un catalogue de questions de recherche et définition des objectifs du projet [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Problématique-et-questionnement)
 
 1. une documentation du code SPARQL utilisé pour récupérer les données de Wikidata
 
