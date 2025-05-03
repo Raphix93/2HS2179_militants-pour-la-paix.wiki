@@ -48,8 +48,8 @@ On peut ajouter à ce dossier de base quelques éléments qui permettent d'avoir
 
 1. un catalogue de questions de recherche et définition des objectifs du projet [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Problématique-et-questionnement)
 
-1. une documentation du code SPARQL utilisé pour récupérer les données de Wikidata
+1. une documentation du code SPARQL utilisé pour récupérer les données de Wikidata [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Extraction-des-données-Wikidata)
 
-1. 3 à 5 notebooks Jupyter qui document les analyses effectuées
+1. 3 à 5 notebooks Jupyter qui document les analyses effectuées [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Analyse-des-données)
 
-1. 3 pages en markdown ou HTML qui contiennent les réponses à trois questionnements et résument la manière de les produire et quelques graphiques qui mettent en évidence des phénomènes ou évolutions
+1. 3 pages en markdown ou HTML qui contiennent les réponses à trois questionnements et résument la manière de les produire et quelques graphiques qui mettent en évidence des phénomènes ou évolutions [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Conclusion)
