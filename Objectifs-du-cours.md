@@ -48,7 +48,7 @@ On peut ajouter à ce dossier de base quelques éléments qui permettent d'avoir
 
 1. un catalogue de questions de recherche et définition des objectifs du projet [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Problématique-et-questionnement)
 
-1. une liste des informations disponibles dans Wikidata ou autres sources 
+1. une liste des informations disponibles dans Wikidata ou autres sources [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/data/wdt_persons_properties_20250617.csv)
 
 1. une documentation du code SPARQL utilisé pour récupérer les données de Wikidata [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Extraction-des-données-Wikidata)
 
