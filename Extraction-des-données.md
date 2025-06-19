@@ -11,6 +11,11 @@ La base de données dispose de 2 droits d'utilisation distincts :
 
 ![Users](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/image/Users.png)
 
+Le droit "admin" dispose de droits de "superuser" comprenant des droits d'écriture de la base de données. Le droit "anonymous" dispose uniquement de droits de lecture et d'accès à la base pour consultation.
+
+***
+
+
 # Extraction des données et import dans la base Allegrograph
 
 Ne sont détaillé ici que les requêtes INSERT pour le peuplement de la base de données, pour plus de détail voir les SPARQLBOOKS.
