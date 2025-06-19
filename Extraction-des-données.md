@@ -6,7 +6,7 @@ Nom du ENDPOINT SPARQL : ag132kz7jrzck2hf.allegrograph.cloud/repositories/peace/
 
 Nom du graphe de données : https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md
 
-## Droits
+## Droits d'utilisateurs
 La base de données dispose de 2 droits d'utilisation distincts : 
 
 ![Users](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/image/Users.png)
