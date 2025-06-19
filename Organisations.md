@@ -2,7 +2,33 @@
 
 L'analyse de données provient du 
 
+J'ai commencé mon analyse par une analyse de réseau portant sur le lien entre les personnes, soit mes militants pacifistes et l'ensemble des organisations liés à ces personnes, qu'elles en soient membres ou qu'elles soient employées par elles. 
+
+![Analyse_reseau_personnes_organisations_total](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/Analyse_reseau_personnes_organisations_total.png)
+
+Le résultat est assez brut au vu du nombre de liens affiché, cela demanderait un affichage interactif avec "Plotly" ou un affinement du graphe. J'ai choisi d'affiner ma recherche en prenant seulement les organisations et personnes dans le top 30 de la centralité du Graphe. 
+
+
 ![Analyse_reseau_personnes_organisations](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/Analyse_reseau_personnes_organisations.png)
 
+Cela permet d'affiner la recherche est permet de constater certains liens et tendance parmi ma population. Afin de mettre en avance la force de ses liens j'ai effectué un calcule du "Eigenvector" et du "Betwenness" de mes sujets. La betweenness centrality mesure à quel point un nœud se trouve sur les chemins les plus courts entre d’autres nœuds du graphe. Elle reflète le rôle de médiateur ou de pont stratégique dans la structure du réseau. L’eigenvector centrality quant à elle mesure l’importance d’un nœud en fonction de l’importance de ses voisins.
+Autrement dit, un nœud est d’autant plus central qu’il est connecté à des nœuds eux-mêmes bien connectés. C'est des éléments intéressants dans le cas de notre population, car par définition un militant pacifique ne peut propager ses idées que par une forme de médiation ou d'influence tant en tant qu'individu ou par ses liens avec d'autres individus plus ou moins influant, mais également ses organisations liées.
+
+que je visualise dans le graphe ci-dessous avec une echelle pour plus de visibilité scientifique. 
 
 ![Top_10_centralité_organisation](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/Top_10_centralité_organisation.png)
+
+
+
+| Organisation                                                              | Eigenvector | Betweenness |
+|---------------------------------------------------------------------------|-------------|-------------|
+| Women's International League for Peace and Freedom                        | 0.602493    | 0.047550    |
+| International Committee of Women for Permanent Peace                      | 0.344241    | 0.022614    |
+| Alpha Kappa Alpha                                                         | 0.039041    | 0.027179    |
+| Daughters of the American Revolution                                      | 0.038942    | 0.016796    |
+| Phi Beta Kappa Society                                                    | 0.037484    | 0.004495    |
+| National Union of Societies for Equal Citizenship                         | 0.033281    | 0.000000    |
+| League of Nations Union                                                  | 0.033281    | 0.000000    |
+| National Woman's Party                                                   | 0.028791    | 0.022831    |
+| Norwegian Association for Women's Rights                                  | 0.027022    | 0.000920    |
+| Six Point Group                                                           | 0.024578    | 0.008824    |
