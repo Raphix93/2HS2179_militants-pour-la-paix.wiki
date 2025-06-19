@@ -51,8 +51,8 @@ La méthodologie utilisée dans le cadre de ce projet est la suivante :
 * [DBpedia importation des données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/DBpedia-importation-des-données)
 * [Visualisation des données de DBpedia](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Visualiser-les-données-de-DBpedia)
 
-### Exploration des données de Wikidata
+### Analyse des données de Wikidata
 
-* [Extraction des données Wikidata](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Extraction-des-données-Wikidata)
-* [Analyse des données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Analyse-des-données)
-* [Conclusion](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Conclusion)
+* [Exploration des données Wikidata](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Exploration-des-données-Wikidata)
+* [Extraction des données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Analyse-des-données)
+* [Résultats des analyses de données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Conclusion)
