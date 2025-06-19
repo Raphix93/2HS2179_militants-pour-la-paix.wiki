@@ -1,7 +1,9 @@
 # Création de la base de données Allegrograph
 
-Nom de la base de données : ag132kz7jrzck2hf.allegrograph.cloud/repositories/peace/
+Nom de la base de données : ag132kz7jrzck2hf.allegrograph.cloud/repositories/peace/ 
+
 Nom du ENDPOINT SPARQL : ag132kz7jrzck2hf.allegrograph.cloud/repositories/peace/sparql
+
 Nom du graphe de données : https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md
 
 ## Droits
