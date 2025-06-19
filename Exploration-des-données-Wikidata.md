@@ -2,7 +2,7 @@
 
 ## Exploration des propriétés existantes
 
-Le catalogue des informations présents sur Wikidata est disponible ici : [wdt_persons_properties_20250617.csv](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/data/wdt_persons_properties_20250617.csv)
+Le catalogue des informations présentes sur Wikidata est disponible ici : [wdt_persons_properties_20250617.csv](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/data/wdt_persons_properties_20250617.csv)
 
 Les 50 premières lignes sont disponible dans le tableau ci-dessous : 
 
