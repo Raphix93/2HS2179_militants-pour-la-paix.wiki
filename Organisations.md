@@ -1,6 +1,6 @@
 # Appartenance aux organisations
 
-L'analyse de données provient du 
+L'analyse de données provient du Jupyter notebook : [wdt_persons_organisations_networks.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/wdt_persons_organisations_networks.ipynb)
 
 J'ai commencé mon analyse par une analyse de réseau portant sur le lien entre les personnes, soit mes militants pacifistes et l'ensemble des organisations liés à ces personnes, qu'elles en soient membres ou qu'elles soient employées par elles. 
 
@@ -18,6 +18,7 @@ que je visualise dans le graphe ci-dessous avec une echelle pour plus de visibil
 
 ![Top_10_centralité_organisation](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/Top_10_centralité_organisation.png)
 
+De ses observations nous pouvons les afficher en tableau pour plus de clarté.
 
 
 | Organisation                                                              | Eigenvector | Betweenness |
@@ -32,3 +33,5 @@ que je visualise dans le graphe ci-dessous avec une echelle pour plus de visibil
 | National Woman's Party                                                   | 0.028791    | 0.022831    |
 | Norwegian Association for Women's Rights                                  | 0.027022    | 0.000920    |
 | Six Point Group                                                           | 0.024578    | 0.008824    |
+
+Nous pouvons d'abord observer l'importance du féminisme dans le cadre de notre population de militants pacifistes avec de très nombreuses organisations influant dans mon graphe. Mais également des groupes d'influence et des sororités universitaire américaine pour la plupart.
