@@ -126,3 +126,157 @@ WHERE {
   }
 }
 ```
+
+
+## Fields
+
+SPARQLBOOK : [wdt_import_fields.sparqlbook](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/wdt_import_fields.sparqlbook)
+
+```
+PREFIX wd:       <http://www.wikidata.org/entity/>
+PREFIX wdt:      <http://www.wikidata.org/prop/direct/>
+PREFIX rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:     <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd:       <http://www.bigdata.com/rdf#>
+
+WITH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md>
+INSERT {
+  ?item  wdt:P101  ?field .
+  ?field rdfs:label ?fieldLabel .
+}
+WHERE {
+  ## 1) On puise dans le graphe local pour trouver toutes les personnes (Q5)
+  GRAPH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md> {
+    ?item rdf:type wd:Q5 .
+  }
+
+  ## 2) Pour chaque ?item détecté, on interroge Wikidata pour récupérer P101 et son label
+  SERVICE <https://query.wikidata.org/sparql> {
+    ?item wdt:P101 ?field .
+    BIND (?fieldLabel as ?fieldLabel)
+    SERVICE wikibase:label {
+      bd:serviceParam wikibase:language "en" .
+      # cela crée automatiquement ?fieldLabel = le label anglais de ?field
+    }
+  }
+}
+```
+
+## Relationship to organisation
+
+SPARQLBOOK : [wdt_import_relationships_to_organisations.sparqlbook](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/wdt_import_relationships_to_organisations.sparqlbook)
+
+###Employer
+
+
+```
+PREFIX franzOption_defaultDatasetBehavior: <franz:rdf>
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+
+WITH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md>
+INSERT {
+    ?item wdt:P108 ?organisation .
+    ?organisation rdfs:label ?organisationLabel .
+}
+WHERE {
+    {
+        SELECT ?item
+        WHERE {
+            ?item a wd:Q5 .
+        }
+        ORDER BY ?item
+        OFFSET 10000         # à adapter : 0, 10000, 20000, etc.
+        LIMIT 10000
+    }
+    
+    SERVICE <https://query.wikidata.org/sparql> {
+        ?item wdt:P108 ?organisation .
+        SERVICE wikibase:label { 
+            bd:serviceParam wikibase:language "en" .
+            ?organisation rdfs:label ?organisationLabel .
+        }
+    }
+}
+
+```
+
+### Membership
+
+```
+PREFIX franzOption_defaultDatasetBehavior: <franz:rdf>
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+
+WITH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md>
+INSERT {
+  ?item wdt:P463 ?organisation .
+  ?organisation rdfs:label ?organisationLabel .
+}
+WHERE {
+  {
+    SELECT ?item
+    WHERE {
+      ?item a wd:Q5 .
+    }
+    ORDER BY ?item
+    OFFSET 0   # ← À modifier pour chaque segment (0 / 10000 / 20000 / 30000)
+    LIMIT 10000
+  }
+
+  SERVICE <https://query.wikidata.org/sparql> {
+    ?item wdt:P463 ?organisation .
+    SERVICE wikibase:label {
+      bd:serviceParam wikibase:language "en" .
+      ?organisation rdfs:label ?organisationLabel .
+    }
+  }
+}
+```
+
+### Educated at 
+
+```
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+
+WITH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md>
+INSERT {?item wdt:P69 ?organisation.
+         ?organisation rdfs:label ?organisationLabel}
+WHERE
+    {
+        ## Find the persons in the imported graph
+        {SELECT ?item
+        WHERE 
+                {?item a wd:Q5.}
+        ORDER BY ?item      
+        #OFFSET 10000
+        #OFFSET 20000
+        OFFSET 30000
+        LIMIT 10000
+
+        }
+        ## 
+        SERVICE <https://query.wikidata.org/sparql>
+            {
+                # educated at
+                ?item wdt:P69 ?organisation.
+                BIND (?organisationLabel as ?organisationLabel)
+                SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+            }
+                
+        } 
+```
