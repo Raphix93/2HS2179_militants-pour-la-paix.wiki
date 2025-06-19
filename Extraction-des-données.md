@@ -180,8 +180,7 @@ WHERE {
 
 SPARQLBOOK : [wdt_import_relationships_to_organisations.sparqlbook](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/wdt_import_relationships_to_organisations.sparqlbook)
 
-###Employer
-
+### Employer
 
 ```
 PREFIX franzOption_defaultDatasetBehavior: <franz:rdf>
