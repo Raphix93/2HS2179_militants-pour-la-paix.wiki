@@ -5,7 +5,7 @@
 
 # Extraction des données et import dans la base Allegrograph
 
-Ne sont détaillé ici que les requêtes INSERT pour le peuplement de la base de données, pour plus de détail voir les SPARQLBOOK.
+Ne sont détaillé ici que les requêtes INSERT pour le peuplement de la base de données, pour plus de détail voir les SPARQLBOOKS.
 
 ## Population
 
@@ -47,4 +47,82 @@ INSERT {
         SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }   
         }
         }
+```
+
+## country of citizenship
+
+SPARQLBOOK : [wdt_import_citizenships.sparqlbook](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/wdt_import_citizenships.sparqlbook)
+
+```
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+
+WITH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md>
+INSERT {?item wdt:P27 ?citizenship.}
+WHERE
+    {
+        ## Find the persons in the imported graph
+        {SELECT ?item
+        WHERE 
+                {?item a wd:Q5.}
+        ORDER BY ?item      
+        #OFFSET 8000
+        #OFFSET 16000
+        #OFFSET 24000
+        #OFFSET 32000
+        LIMIT 10000
+
+        }
+        ## 
+        SERVICE <https://query.wikidata.org/sparql>
+            {
+                ?item wdt:P27 ?citizenship.
+            }
+                
+        }
+
+```
+## Occupation
+
+SPARQLBOOK : [wdt_import_occupations.sparqlbook](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/wdt_import_occupations.sparqlbook)
+
+```
+PREFIX wd:       <http://www.wikidata.org/entity/>
+PREFIX wdt:      <http://www.wikidata.org/prop/direct/>
+PREFIX rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:     <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd:       <http://www.bigdata.com/rdf#>
+
+WITH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md>
+INSERT {
+  ?item wdt:P106       ?occupation .
+  ?occupation rdfs:label ?occupationLabel .
+}
+WHERE {
+  ## 1) On sélectionne d’abord, DANS LE GRAPHE LOCAL (importé), les 10 000 premiers sujets de type wd:Q5
+  GRAPH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md> {
+    {
+      SELECT ?item
+      WHERE {
+        ?item rdf:type wd:Q5 .
+      }
+      ORDER BY ?item
+      OFFSET 0     # → à remplacer par 0, 10000, 20000 selon l’étape
+      LIMIT 10000
+    }
+  }
+
+  ## 2) Pour chaque ?item ainsi obtenu, on interroge l’endpoint Wikidata pour récupérer P106
+  SERVICE <https://query.wikidata.org/sparql> {
+    ?item wdt:P106 ?occupation .
+    SERVICE wikibase:label {
+      bd:serviceParam wikibase:language "en" .
+      # Cela crée automatiquement ?occupationLabel (le label anglais de ?occupation)
+    }
+  }
+}
 ```
