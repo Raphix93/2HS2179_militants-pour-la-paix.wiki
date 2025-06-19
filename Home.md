@@ -54,5 +54,5 @@ La méthodologie utilisée dans le cadre de ce projet est la suivante :
 ### Analyse des données de Wikidata
 
 * [Exploration des données Wikidata](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Exploration-des-données-Wikidata)
-* [Extraction des données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Analyse-des-données)
+* [Extraction des données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Extraction-des-données)
 * [Résultats des analyses de données](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Conclusion)
