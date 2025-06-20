@@ -1,8 +1,24 @@
 # Appartenance aux organisations
 
-L'analyse de données provient du Jupyter notebook : [wdt_persons_organisations_networks.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/wdt_persons_organisations_networks.ipynb)
+L'analyse de données provient des Jupyter notebooks : [wdt_organisations_types.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/wdt_organisations_types.ipynb), [wdt_persons_organisations_networks.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/wdt_persons_organisations_networks.ipynb)
 
-J'ai commencé mon analyse par une analyse de réseau portant sur le lien entre les personnes, soit mes militants pacifistes et l'ensemble des organisations liés à ces personnes, qu'elles en soient membres ou qu'elles soient employées par elles. 
+En prélude, il est intéressant de s'intéresser aux types d'organisation, dont son employé ou membre, les militants pour la paix. 
+
+![Type_organisation](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/Type_organisation.png)
+
+L'on peut constater qu'un profile se détache, les militants pacifistes sont surreprésenté dans des emploies de chercheurs ou enseignants dans les universités.
+
+Statistique | Valeur
+-- | --
+chi-2 (χ²) | 338.95
+Degrés de liberté (dof) | 6
+p-value | 3.627845453123343e-70
+phi-2 (φ²) (inertie totale) | 0.4991941046497402
+V de Cramer | 0.7065366973128432
+
+Les tests statistiques confirment sans surprise un lien fort de corrélation entre ces variables, les types d'organisation sont bien liés de manière évidente aux types de relation. Le test chi-2 montre de façon très significative la dépendance des deux variables confirmée par la p-value qui est ici très forte. L'inertie et le test de Cramer montrent un lien fort entre les deux variables.
+
+Je poursuis mon analyse par une analyse de réseau portant sur le lien entre les personnes, soit mes militants pacifistes et l'ensemble des organisations liés à ces personnes, qu'elles en soient membres ou qu'elles soient employées par elles. 
 
 ![Analyse_reseau_personnes_organisations_total](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/Analyse_reseau_personnes_organisations_total.png)
 
