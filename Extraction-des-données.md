@@ -24,6 +24,9 @@ Ne sont détaillé ici que les requêtes INSERT pour le peuplement de la base de
 
 SPARQLBOOK : [wikidata_import_population.sparqlbook](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/wikidata_import_population.sparqlbook)
 
+
+Cette requête SPARQL interroge Wikidata pour extraire tous les individus (« instance of » Q5) dont la profession est « militant pacifique » (P106=Q16323111), nés entre 1800 et 2000, puis en calcule l’année de naissance, récupère leur étiquette et leur genre. Elle insère ensuite, dans le graphe Allegrograph désigné nommé par un URI sur GitHub, un ensemble de triplets décrivant pour chacun : l’URI de l’élément, son libellé, son genre et son année de naissance.
+
 ```
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
@@ -66,11 +69,14 @@ INSERT {
 
 SPARQLBOOK : [wdt_import_citizenships.sparqlbook](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/wdt_import_citizenships.sparqlbook)
 
+Cette requête SPARQL parcourt le graphe Allegrograph d’importation pour en extraire jusqu’à 10 000 éléments de type humain (wd:Q5). Pour chacun, elle interroge ensuite le service Wikidata afin de récupérer sa citoyenneté (wdt:P27) et insère ces informations (?item wdt:P27 ?citizenship) dans le même graphe.
+
 ```
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX franzOption_defaultDatasetBehavior: <franz:rdf>
 
 
 WITH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md>
@@ -102,6 +108,8 @@ WHERE
 
 SPARQLBOOK : [wdt_import_occupations.sparqlbook](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/wdt_import_occupations.sparqlbook)
 
+Cette requête SPARQL importe de Allegrograph en lots de 10 000 sujets de type humain (wd:Q5), en sélectionnant d’abord ces items via un SELECT. Pour chaque item, elle interroge l’endpoint Wikidata afin de récupérer la propriété P106 (occupation) et son libellé anglais, puis insère dans la base de données Allegrograph les triplets ?item wdt:P106 ?occupation et ?occupation rdfs:label ?occupationLabel.
+
 ```
 PREFIX wd:       <http://www.wikidata.org/entity/>
 PREFIX wdt:      <http://www.wikidata.org/prop/direct/>
@@ -109,6 +117,7 @@ PREFIX rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs:     <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd:       <http://www.bigdata.com/rdf#>
+PREFIX franzOption_defaultDatasetBehavior: <franz:rdf>
 
 WITH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md>
 INSERT {
@@ -145,6 +154,8 @@ WHERE {
 
 SPARQLBOOK : [wdt_import_fields.sparqlbook](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/wdt_import_fields.sparqlbook)
 
+Cette requête SPARQL parcourt tout d’abord le graphe Allegrograph pour identifier tous les éléments de type « humain » (wd:Q5), puis pour chacun interroge l’endpoint Wikidata afin de récupérer la propriété P101 (domaine d’activité) et son libellé en anglais. Elle insère ensuite dans le même graphe local les triplets ?item wdt:P101 ?field et ?field rdfs:label ?fieldLabel.
+
 ```
 PREFIX wd:       <http://www.wikidata.org/entity/>
 PREFIX wdt:      <http://www.wikidata.org/prop/direct/>
@@ -152,6 +163,7 @@ PREFIX rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs:     <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd:       <http://www.bigdata.com/rdf#>
+PREFIX franzOption_defaultDatasetBehavior: <franz:rdf>
 
 WITH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md>
 INSERT {
@@ -181,6 +193,8 @@ WHERE {
 SPARQLBOOK : [wdt_import_relationships_to_organisations.sparqlbook](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/wdt_import_relationships_to_organisations.sparqlbook)
 
 ### Employer
+
+Cette requête SPARQL extrait par lots de 10 000 personnes (wd:Q5) depuis Allegrograph, interroge Wikidata pour récupérer leur affiliation professionnelle (P108) ainsi que le libellé anglais de chaque organisation, puis insère dans le même graphe les triplets ?item wdt:P108 ?organisation et ?organisation rdfs:label ?organisationLabel. Elle enrichit ainsi le graphe en associant à chaque individu son employeur et son nom en anglais.
 
 ```
 PREFIX franzOption_defaultDatasetBehavior: <franz:rdf>
@@ -220,6 +234,8 @@ WHERE {
 
 ### Membership
 
+Cette requête SPARQL parcourt Allegrograph par segments de 10 000 sujets de type humain (wd:Q5), interroge ensuite l’endpoint Wikidata pour récupérer pour chacun la propriété « membre de » (P463) et le libellé anglais de l’organisation. Elle insère enfin dans le même graphe les triplets ?item wdt:P463 ?organisation et ?organisation rdfs:label ?organisationLabel. De cette manière le graphe est enrichi avec l’appartenance organisationnelle de chaque individu.
+
 ```
 PREFIX franzOption_defaultDatasetBehavior: <franz:rdf>
 PREFIX wd: <http://www.wikidata.org/entity/>
@@ -257,6 +273,8 @@ WHERE {
 
 ### Educated at 
 
+Cette requête SPARQL sélectionne un segment de 10 000 personnes (wd:Q5) à partir d'Allegrograph, puis interroge l’endpoint Wikidata pour récupérer leur propriété « educated at » (P69) et le libellé anglais de l’établissement. Elle insère enfin dans le même graphe les triplets ?item wdt:P69 ?organisation et ?organisation rdfs:label ?organisationLabel. Ainsi, chaque individu du lot se voit associé à son institution de formation et à son nom en anglais.
+
 ```
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
@@ -264,6 +282,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd: <http://www.bigdata.com/rdf#>
+PREFIX franzOption_defaultDatasetBehavior: <franz:rdf>
 
 WITH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md>
 INSERT {?item wdt:P69 ?organisation.
