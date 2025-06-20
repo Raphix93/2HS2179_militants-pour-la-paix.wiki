@@ -52,10 +52,10 @@ On peut ajouter à ce dossier de base quelques éléments qui permettent d'avoir
 
 1. une documentation du code SPARQL utilisé pour récupérer les données de Wikidata [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Extraction-des-données)
 
-1. 3 à 5 notebooks Jupyter qui document les analyses effectuées [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Analyse-des-données)
+1. 3 à 5 notebooks Jupyter qui document les analyses effectuées [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/tree/main/notebooksJupyter)
 
-* un notebook concernant une distribution de variable qualitative avec évolution dans le temps 
-* un notebook avec une analyse bivariée de variables qualitatives et test du Chi-2 ou analyse factorielle des correspondances
-* un notebook avec une analyse de réseaux 
+* un notebook concernant une distribution de variable qualitative avec évolution dans le temps [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/wdt_bivariee_generations_continents_triplestore.ipynb)
+* un notebook avec une analyse bivariée de variables qualitatives et test du Chi-2 ou analyse factorielle des correspondances [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/wdt_bivariee_generations_continents_triplestore.ipynb)
+* un notebook avec une analyse de réseaux [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/wdt_persons_organisations_networks.ipynb)
 
 1. 3 pages en markdown ou HTML qui contiennent les réponses à trois questionnements et résument la manière de les produire et quelques graphiques qui mettent en évidence des phénomènes ou évolutions [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Conclusion)
