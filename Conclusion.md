@@ -5,6 +5,8 @@ Les conclusions de cette recherche tend à répondre à 3 questions de recherche
 * Quelles sont les années de naissances des militants pour la paix ?
 * Durant leur vie, ont-ils été affiliés à des organisations ?
 
+Voir : [Problématique et questionnement](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Problématique-et-questionnement)
+
 # Origines
 
 La question des origines géographiques des militants de la paix est traité dans la page [Origine](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Origine).
