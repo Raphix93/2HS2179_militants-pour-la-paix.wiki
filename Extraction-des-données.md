@@ -311,3 +311,48 @@ WHERE
                 
         } 
 ```
+
+## Birth Place
+
+SPARQLBOOK : [wdt_import_birth_places.sparqlbook](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/wdt_import_birth_places.sparqlbook)
+
+Cette requête SPARQL enrichit le graphe Allegrograph en y ajoutant, pour chaque personne (wd:Q5) déjà importée, sa localité de naissance (P19) et le libellé anglais de ce lieu. Elle inscrit dans le graphe un triplet liant l’item à son lieu de naissance, puis décrit ce lieu avec son rdfs:label et le classe sdh:C13.
+
+```
+PREFIX wd:    <http://www.wikidata.org/entity/>
+PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd:    <http://www.bigdata.com/rdf#>
+PREFIX sdh:   <https://sdhss.org/ontology/core/>
+PREFIX franzOption_defaultDatasetBehavior: <franz:rdf>
+
+INSERT {
+  GRAPH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md> {
+    ?item     wdt:P19       ?birthPlace .
+    ?birthPlace
+              rdfs:label    ?birthPlaceLabel ;
+              rdf:type      sdh:C13 .
+  }
+}
+WHERE {
+  GRAPH <https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/wikidata/graph/imported-data.md> {
+    {
+      SELECT ?item
+      WHERE { ?item a wd:Q5. }
+      ORDER BY ?item
+      OFFSET 0
+    }
+  }
+  
+  SERVICE <https://query.wikidata.org/sparql> {
+    ?item wdt:P19 ?birthPlace .
+    # Récupération du label anglais
+    SERVICE wikibase:label {
+      bd:serviceParam wikibase:language "en" .
+      # wikibase:label déclare automatiquement ?birthPlaceLabel
+    }
+  }
+}
+```
