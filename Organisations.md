@@ -6,7 +6,7 @@ En prélude, il est intéressant de s'intéresser aux types d'organisation, dont
 
 ![Type_organisation](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/Type_organisation.png)
 
-L'on peut constater qu'un profile se détache, les militants pacifistes sont surreprésenté dans des emploies de chercheurs ou enseignants dans les universités.
+L'on peut constater qu'un profile se détache, les militants pacifistes sont surreprésentés dans des emploies universitaires.
 
 Statistique | Valeur
 -- | --
