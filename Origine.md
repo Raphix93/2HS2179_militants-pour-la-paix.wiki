@@ -4,6 +4,13 @@ Dans cette page nous explorerons les origines et l'impacte de celle-ci sur les m
 
 Le notebook utilisé pour l'analyse des données est disponible ici : [wdt_bivariee_generations_continents_triplestore.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/wdt_bivariee_generations_continents_triplestore.ipynb)
 
+## Top 10 des origines des militants pacifistes
+
+Afin de mieux connaitre la répartition des militants pacifistes à travers le monde, j'ai compté leur pays et effectué une distribution générale de celle-ci entre 1800 et 2000. Pour plus de lisibilité, la distribution suivante est un top 10. 
+
+![distribution de la population top 10 par pays](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/distribution_pays.png)
+
+Cette distribution du top 10 des pays les plus représentés dans ma population contient environ 50% de mon effectif total, elle est donc relativement représentante d'une tendance générale. L'on peut constater que le militantisme pacifique sous toutes ses formes touche dans mes données majoritairement une population occidentale, avec une surreprésentation des États-Unis. Cela peut s'expliquer par un biais des données provenant de Wikidata, mais également une implication des États-Unis dans beaucoup de conflits à travers le monde, des mouvements militants intérieurs très fort notamment pour la cause afro-américaine et son rôle précurseur en tant que première puissance mondiale dans l'émergence de mouvement contestataire et militant.
 
 ## Impact de l'origine sur le genre des militants pacifiques
 
