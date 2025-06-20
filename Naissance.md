@@ -8,9 +8,9 @@ Afin d'observer les naissances des militants de la paix, il est intéressant d'e
 
 ![naissances par continent](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/naissances_continent.png)
 
-Nous pouvons observer dans la population une importante partie des militants pacifistes de ma population sont née entre 1925-1949, il pourrait majoritairement dans les pays occidentaux ayant connue à cette période 2 guerres mondiales. Nous pouvons aussi noter l'apparition de militants pacifistes à partir du début du 20e siècles et une croissance de ces populations en Asie et Afrique, même si l'occident reste majoritaire. Nous pouvons déterminer plus précisément la variation de cette population dans le graphique suivant.
+Nous pouvons observer dans la population une importante partie des militants pacifistes de ma population sont née entre 1925-1949, il pourrait majoritairement dans les pays occidentaux ayant connue à cette période 2 guerres mondiales. Nous pouvons aussi noter l'apparition de militants pacifistes à partir du début du 20e siècle et une croissance de ces populations en Asie et Afrique, même si l'occident reste majoritaire. Nous pouvons déterminer plus précisément la variation de cette population dans le graphique suivant.
 
-![Analyse bivariée par continent et tout les 25ans](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/bivarie_continent_25ans.png)
+![Analyse bivariée par continent et tous les 25ans](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/bivarie_continent_25ans.png)
 
 ## Tests statistiques
 
@@ -22,7 +22,7 @@ p-value | 0.0025710022423837578
 phi-2 (φ²) (inertie totale) | 0.027483872659955874
 V de Cramer | 0.10125752073033593
 
-L'on constate grâce à la p-value, qu'il y a bien un lien significatif entre ma distribution et les continents, soit qu'il y a bien une différence statistique significative, les variables sont donc dépendante. Le test de cramer montre cependant une faible ampleur de cette variation, il s'agit donc d'un lien existant, mais modeste. Une interprétation qualitative reste donc très intéressante pour interpréter au cas par cas les variations de ma population entre les continents est tiré quelques conclusions de cette analyse de données.
+L'on constate grâce à la p-value, qu'il y a bien un lien significatif entre ma distribution et les continents, soit qu'il y a bien une différence statistique significative, les variables sont donc dépendante. Le test de cramer montre cependant une faible ampleur de cette variation, il s'agit donc d'un lien existant, mais modeste. Une interprétation qualitative reste donc très intéressante pour interpréter au cas par cas les variations de ma population entre les continents et tirer quelques conclusions de cette analyse de données.
 
 ## Conclusion
 
