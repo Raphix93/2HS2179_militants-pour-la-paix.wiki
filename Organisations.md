@@ -2,7 +2,7 @@
 
 L'analyse de données provient des Jupyter notebooks : [wdt_organisations_types.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/wdt_organisations_types.ipynb), [wdt_persons_organisations_networks.ipynb](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/wdt_persons_organisations_networks.ipynb)
 
-En prélude, il est intéressant de s'intéresser aux types d'organisation, dont son employé ou membre, les militants pour la paix. 
+En prélude, il est intéressant de s'intéresser aux types d'organisation, dont son employé ou membre, les militants pacifistes. 
 
 ![Type_organisation](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/Type_organisation.png)
 
