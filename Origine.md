@@ -14,13 +14,13 @@ Cette distribution du top 10 des pays les plus représentés dans ma population 
 
 ## Impact de l'origine sur le genre des militants pacifiques
 
-Maintenant que nous connaissant la répartition globale des militants pacifiques dans le monde, nous pouvons nous demander si il y a un impact sociologique par le biais du genre entre ces origines.
+Maintenant que nous connaissant la répartition globale des militants pacifiques dans le monde, nous pouvons nous demander s’il y a un impact sociologique par le biais du genre entre ces origines.
 
 Notre analyse montre le résultat suivant : 
 
 ![Genre par continents](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/genre_continent.png)
 
-## Tests Statistiques 
+## Tests statistiques 
 
 Statistique | Valeur
 -- | --
@@ -30,7 +30,7 @@ p-value | 6.278130418295044e-07
 phi-2 (φ²) (inertie totale) | 0.024788875458792534
 V de Cramer | 0.20894009668426278
 
-En termes d'interprétation des résultats le Chi2 qui permet de déterminer par la somme des écarts aux carrés, les résultats obtenus par rapport aux résultats attendus si les deux variables soit les genres et les continents étaient statistiquement indépendantes. Avec 39.29 nous avons un écart important. Cela est confirmé par la p-value de 6.27 supérieur au seuil de 5% menant à la conclusion qu'il y a bien un lien entre les variables qui n'est pas dû au hasard, elles sont dépendantes, l'on peut rejeter le test d'indépendance. Le test de Cramer avec 0.208 indique une association modéré de nos variables.
+En termes d'interprétation des résultats, le Chi2 qui permet de déterminer par la somme des écarts aux carrés, les résultats obtenus par rapport aux résultats attendus si les deux variables, soit les genres et les continents étaient statistiquement indépendantes. Avec 39.29 nous avons un écart important. Cela est confirmé par la p-value de 6.27 supérieur au seuil de 5% menant à la conclusion qu'il y a bien un lien entre les variables qui n'est pas dû au hasard, elles sont dépendantes, l'on peut rejeter le test d'indépendance. Le test de Cramer avec 0.208 indique une association modérée de nos variables.
 
 Il est également intéressant de regarder la variance des résultats en détail par continuant que j'ai résumé dans le tableau suivant.
 
