@@ -30,6 +30,11 @@ La méthodologie utilisée dans le cadre de ce projet est la suivante :
 * Import et curation des données en utilisant la base de données `sqlite` et l'interface `Dbeaver`
 * Interrogation des données en créant des vues `SQL` pour répondre à des questions de recherche
 * Analyse des données et visualisations de celle-ci par l'intermédiaire de scripts `python` sous forme de `Jupyter notebook`
+* Création d'une base de données graphes "Allegrograph"
+* Exploration des données de wikidata sur les militants pacifistes
+* Extraction et import des données sous forme de triplet ou Quads afin d'en faire un graphe en utilisant des `SPARQLBOOKS`
+Analyse des données et création de visualisations à partir de `Jupyter notebooks`
+
 
 ## Système d'information
 
