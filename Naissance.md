@@ -14,13 +14,13 @@ Nous pouvons observer dans la population une importante partie des militants pac
 
 ## Tests statistiques
 
-Chi2 : 42.24 , dof : 20
-
-p-value : 0.0025710022423837578
-
-phi2 = inertie (variance totale) : 0.027483872659955874
-
-Cramer:  0.10125752073033593
+Statistique | Valeur
+-- | --
+chi-2 (χ²) | 42.24
+Degrés de liberté (dof) | 20
+p-value | 0.0025710022423837578
+phi-2 (φ²) (inertie totale) | 0.027483872659955874
+V de Cramer | 0.10125752073033593
 
 L'on constate grâce à la p-value, qu'il y a bien un lien significatif entre ma distribution et les continents, soit qu'il y a bien une différence statistique significative, les variables sont donc dépendante. Le test de cramer montre cependant une faible ampleur de cette variation, il s'agit donc d'un lien existant, mais modeste. Une interprétation qualitative reste donc très intéressante pour interpréter au cas par cas les variations de ma population entre les continents est tiré quelques conclusions de cette analyse de données.
 
