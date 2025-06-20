@@ -13,7 +13,7 @@ Notre analyse montre le résultat suivant :
 
 ![Genre par continents](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/genre_continent.png)
 
-##Tests Statistiques 
+## Tests Statistiques 
 
 Chi2 : 39.29 , dof : 6
 
