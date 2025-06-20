@@ -50,7 +50,7 @@ On peut ajouter à ce dossier de base quelques éléments qui permettent d'avoir
 
 1. une liste des informations disponibles dans Wikidata ou autres sources [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/sparqlbooks/data/wdt_persons_properties_20250617.csv)
 
-1. une documentation du code SPARQL utilisé pour récupérer les données de Wikidata [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Extraction-des-données-Wikidata)
+1. une documentation du code SPARQL utilisé pour récupérer les données de Wikidata [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Extraction-des-données)
 
 1. 3 à 5 notebooks Jupyter qui document les analyses effectuées [[Résultat]](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/wiki/Analyse-des-données)
 
