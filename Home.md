@@ -33,7 +33,7 @@ La méthodologie utilisée dans le cadre de ce projet est la suivante :
 * Création d'une base de données graphes "Allegrograph"
 * Exploration des données de wikidata sur les militants pacifistes
 * Extraction et import des données sous forme de triplet ou Quads afin d'en faire un graphe en utilisant des `SPARQLBOOKS`
-Analyse des données et création de visualisations à partir de `Jupyter notebooks`
+* Analyse des données et création de visualisations à partir de `Jupyter notebooks`
 
 
 ## Système d'information
