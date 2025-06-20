@@ -43,3 +43,7 @@ Oceania | Femmes (+1.3) | Tendance légère
 Africa | Femmes (+1.4) | Tendance légère
 Asia, Eurasia | Aucun | Répartition équilibrée
 
+## Conclusion
+
+Pour répondre à notre question de recherche "Quelles sont les origines des militants pour la paix ?", nous pouvons constater dans les données recueillies, des origines très occidentale, principalement nord-américaine avec comme pays principal les États-Unis. L'analyse de l'impact de cette Origine sur la population de militants pour le pays montre notamment sociologiquement un biais dans la distribution des genres. Avec une surreprésentation des hommes en Amérique du Nord et une surreprésentation des femmes en Europe. Cela peut s'expliquer par des biais culturels, mais également par les causes militantes propres dans ces pays.
+
