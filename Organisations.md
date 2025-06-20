@@ -14,7 +14,7 @@ Le résultat est assez brut au vu du nombre de liens affiché, cela demanderait 
 Cela permet d'affiner la recherche est permet de constater certains liens et tendance parmi ma population. Afin de mettre en avance la force de ses liens j'ai effectué un calcule du "Eigenvector" et du "Betwenness" de mes sujets. La betweenness centrality mesure à quel point un nœud se trouve sur les chemins les plus courts entre d’autres nœuds du graphe. Elle reflète le rôle de médiateur ou de pont stratégique dans la structure du réseau. L’eigenvector centrality quant à elle mesure l’importance d’un nœud en fonction de l’importance de ses voisins.
 Autrement dit, un nœud est d’autant plus central qu’il est connecté à des nœuds eux-mêmes bien connectés. C'est des éléments intéressants dans le cas de notre population, car par définition un militant pacifique ne peut propager ses idées que par une forme de médiation ou d'influence tant en tant qu'individu ou par ses liens avec d'autres individus plus ou moins influant, mais également ses organisations liées.
 
-que je visualise dans le graphe ci-dessous avec une echelle pour plus de visibilité scientifique. 
+La visualisation ci-dessous permet avec une échelle pour plus de lisibilité scientifique de replacer les organisations notables de mon graphe par rapport avec leur centralité dans celui-ci. 
 
 ![Top_10_centralité_organisation](https://github.com/Raphix93/2HS2179_militants-pour-la-paix/blob/main/notebooksJupyter/visualisation/Top_10_centralité_organisation.png)
 
@@ -34,4 +34,6 @@ De ses observations nous pouvons les afficher en tableau pour plus de clarté.
 | Norwegian Association for Women's Rights                                  | 0.027022    | 0.000920    |
 | Six Point Group                                                           | 0.024578    | 0.008824    |
 
-Nous pouvons d'abord observer l'importance du féminisme dans le cadre de notre population de militants pacifistes avec de très nombreuses organisations influant dans mon graphe. Mais également des groupes d'influence et des sororités universitaire américaine pour la plupart.
+## Conclusion
+
+Sur le point de vue des organisations, nous pouvons d'abord observer l'importance du féminisme dans le cadre de notre population de militants pacifistes avec de très nombreuses organisations influentes dans mon graphe. Mais également des groupes d'influence et des sororités universitaire américaine pour la plupart. Cela montre également l'importance des États-Unis sur le plan de la diffusion de ces formes de militantisme pacifiste et ces différentes organisations sont également intéressantes au regard du "softpower". La population de militants pacifistes présents dans cette étude étant majoritairement américaine pour 1/3, il est intéressant de l'observer au regard des liens entre ces personnes, mais également que cela se rejoint sur le plan des organisations. 
