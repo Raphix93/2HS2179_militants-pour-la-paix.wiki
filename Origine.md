@@ -22,13 +22,13 @@ Notre analyse montre le résultat suivant :
 
 ## Tests Statistiques 
 
-Chi2 : 39.29 , dof : 6
-
-p-value : 6.278130418295044e-07
-
-phi2 = inertie (variance totale) : 0.024788875458792534
-
-Cramer:  0.20894009668426278
+Statistique | Valeur
+-- | --
+chi-2 (χ²) | 39.29
+Degrés de liberté (dof) | 6
+p-value | 6.278130418295044e-07
+phi-2 (φ²) (inertie totale) | 0.024788875458792534
+V de Cramer | 0.20894009668426278
 
 En termes d'interprétation des résultats le Chi2 qui permet de déterminer par la somme des écarts aux carrés, les résultats obtenus par rapport aux résultats attendus si les deux variables soit les genres et les continents étaient statistiquement indépendantes. Avec 39.29 nous avons un écart important. Cela est confirmé par la p-value de 6.27 supérieur au seuil de 5% menant à la conclusion qu'il y a bien un lien entre les variables qui n'est pas dû au hasard, elles sont dépendantes, l'on peut rejeter le test d'indépendance. Le test de Cramer avec 0.208 indique une association modéré de nos variables.
 
