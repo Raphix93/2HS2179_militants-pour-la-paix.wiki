@@ -14,7 +14,7 @@ Cette distribution du top 10 des pays les plus représentés dans ma population 
 
 ## Impact de l'origine sur le genre des militants pacifiques
 
-Maintenant que nous connaissant la répartition globale des militants pacifiques, nous pouvons nous demander si il y a un impact sociologique par le biais du genre.
+Maintenant que nous connaissant la répartition globale des militants pacifiques dans le monde, nous pouvons nous demander si il y a un impact sociologique par le biais du genre entre ces origines.
 
 Notre analyse montre le résultat suivant : 
 
